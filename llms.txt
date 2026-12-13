@@ -2,7 +2,7 @@
 
 > Israel's largest technical community for Web3 developers and builders. By Builders, For Builders. Free technical meetups in Tel Aviv and online since 2022.
 
-<!-- llms.txt v2.0 · 13 Dec 2026 -->
+<!-- llms.txt v2.1 · 13 Dec 2026 -->
 
 Web3 Devs Underground (web3devs.org) is Israel's largest technical community for Web3 developers, builders and entrepreneurs. It was founded in 2022 by Shauli Rejwan and Roy Osherove and is powered by Masterkey VC. The community runs free technical meetups and talks given by the people building the technology: no sales pitches, not a crypto-investing group. Topics: blockchain development, smart contracts, cryptography, zero-knowledge proofs (ZK), fully homomorphic encryption (FHE), post-quantum cryptography, security and AI × Web3, and more deep tech in software.
 
@@ -12,7 +12,8 @@ Web3 Devs Underground (web3devs.org) is Israel's largest technical community for
 - Powered by: Masterkey VC
 - Home venue: Startup Nation Central, Lilienblum 28, Tel Aviv, Israel. Every physical event is also livestreamed.
 - Format: physical meetups in Tel Aviv (usually Wednesday evenings) and online sessions, including the "Fireside Chat" interview series hosted by Shauli Rejwan
-- Size: ~12,000 Luma subscribers, 1,500+ Meetup members (rated 4.9), 700+ Telegram members, 50+ events since 2022
+- Size (Dec 2026): 15,000+ subscribers across Luma, Meetup, Telegram and X · 11,600+ attendees in 2025 · 50+ events since 2022 · 100+ talks and sessions on YouTube · 40,000+ video and livestream views · 130K+ impressions on X and LinkedIn in the past 12 months · Meetup rated 4.9★ from 87 ratings
+- Mid-Chain 2026 conference at Ben-Gurion University: 6,000+ views, 21K+ impressions, 2,300+ live viewers on X
 - Cost: free
 - Languages: English and Hebrew
 - Mission: help developers, builders and entrepreneurs become better at what they do by sharing knowledge and best practices on the most interesting technologies around Web3, and broader deep tech (cryptography, quantum, security, AI × Web3)
