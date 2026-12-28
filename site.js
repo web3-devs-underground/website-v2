@@ -45,7 +45,10 @@
       {n:'Team8',       f:'speakers/team8.png',              bg:'#ffffff'},
       {n:'Ginger Security', f:'speakers/ginger-security.png', bg:'#f4f2ef'},
       {n:'Partner',     f:'speakers/swap.png',               bg:'#011110'},
-      {n:'Crypto Mondays', f:'speakers/cryptomondays.svg',   bg:'#0e0e0e'}
+      {n:'Crypto Mondays', f:'speakers/cryptomondays.svg',   bg:'#0e0e0e'},
+      {n:'Soda Labs',   f:'speakers/soda-labs-v1.0.svg',     bg:'#0e0e0e'},
+      {n:'Kritt',       f:'speakers/kritt-v1.0.png',         bg:'#0e0e0e'},
+      {n:'Altshuler Shaham', f:'speakers/altshuler-shaham-white-v1.0.svg', bg:'#0e0e0e'}
     ];
 
     // The live list is managed in Notion ("Website: Speakers & Partners" database)
