@@ -51,7 +51,10 @@
     "https://www.linkedin.com/company/israel-web3-developer-underground/",
     "https://luma.com/web3devs_underground",
     "https://www.meetup.com/israel-web3-developer-underground/",
-    "https://t.me/+-sEflgfrqDoyYWVk"
+    "https://t.me/+-sEflgfrqDoyYWVk",
+    "https://www.instagram.com/web3devsunderground/",
+    "https://www.facebook.com/profile.php?id=122141061999361669",
+    "https://github.com/web3-devs-underground"
   ]
 }
 </script>
@@ -412,7 +415,7 @@
   .cb-title{font-family:var(--disp);font-weight:600;font-size:clamp(24px,3vw,38px);letter-spacing:-0.03em;margin-bottom:20px;}
   .cb-btn{background:#fff;color:#ff1516;padding:11px 24px;border-radius:40px;font-family:var(--disp);font-weight:600;font-size:15px;display:inline-block;}
   .cb-luma{position:relative;z-index:1;font-family:var(--disp);font-weight:700;font-size:clamp(30px,4vw,48px);letter-spacing:-0.02em;color:#fff;}
-  .comm-social{width:100%;max-width:1040px;display:grid;grid-template-columns:repeat(5,1fr);gap:18px;}
+  .comm-social{width:100%;max-width:1040px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
   .cs-card{display:flex;flex-direction:column;align-items:center;gap:12px;padding:30px 16px;border-radius:14px;
     border:1px solid var(--line);background:rgba(255,255,255,.02);text-decoration:none;color:var(--ink);text-align:center;
     transition:transform .2s ease,border-color .2s ease,background .2s ease;}
@@ -484,6 +487,7 @@
   .nme-banner:hover{transform:translateY(-3px);box-shadow:0 24px 60px rgba(0,0,0,.35);}
   .nme-text{position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-start;gap:18px;}
   .nme-title{font-family:var(--disp);font-weight:500;font-size:clamp(26px,3.4vw,42px);letter-spacing:-0.06em;color:#F4F2EF;margin:0;white-space:nowrap;}
+  .nme-sub{font-family:var(--body);font-size:16px;line-height:1.5;color:#F4F2EF;opacity:.82;margin:0;max-width:520px;}
   .nme-btn{display:inline-block;background:#FF1516;color:#F4F2EF;padding:10px 20px;border-radius:14px;font-family:var(--body);font-weight:500;font-size:17px;transition:background .16s ease;}
   .nme-banner:hover .nme-btn{background:#ff3b3c;}
   .nme-luma{flex:none;width:212px;height:132px;display:flex;align-items:center;justify-content:center;}
@@ -495,6 +499,8 @@
     .nme-text{align-items:center;width:100%;}
     .nme-title{font-size:26px;text-align:center;white-space:normal;}
     .nme-luma{width:100%;height:132px;}
+    .nme-sub{text-align:center;}
+    .nme-survey .nme-luma{height:72px;}
   }
   .comm-banner-row{display:flex;gap:24px;}
   .comm-banner-img{display:block;width:100%;max-width:1050px;}
@@ -510,7 +516,7 @@
     border:1px solid var(--line);background:radial-gradient(140% 180% at 100% 0%, rgba(255,21,22,.18), rgba(30,30,30,.5));}
   .cb-luma{font-family:var(--disp);font-weight:600;font-size:clamp(34px,4.6vw,52px);color:#fff;letter-spacing:-0.02em;}
   .luma-star{font-size:.55em;vertical-align:super;margin-left:.05em;}
-  .comm-social{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;}
+  .comm-social{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
   .cs-item{display:flex;flex-direction:column;align-items:center;gap:16px;text-decoration:none;}
   .cs-tile{width:100%;height:auto;aspect-ratio:212/132;display:block;border-radius:14px;transition:transform .2s ease;}
   .cs-item:hover .cs-tile{transform:translateY(-4px);}
@@ -936,6 +942,14 @@
         </div>
         <div class="nme-luma"><span>luma<span class="nme-star">&#10022;</span></span></div>
       </a>
+      <a class="nme-banner nme-survey reveal" href="https://masterkey.fillout.com/t/1WWoJJ4pcsus" target="_blank" rel="noopener noreferrer">
+        <div class="nme-text">
+          <div class="nme-title">Shape What&#39;s Next</div>
+          <p class="nme-sub">Tell us what&#39;s working, what isn&#39;t, and where the community should go next. Anonymous unless you choose to share your details.</p>
+          <span class="nme-btn">Take the Survey</span>
+        </div>
+        <div class="nme-luma"><span>~5 min</span></div>
+      </a>
             <div class="comm-social">
         <a class="cs-item" href="https://t.me/+-sEflgfrqDoyYWVk" target="_blank" rel="noopener noreferrer">
           <img class="cs-tile" src="social/telegram.svg" alt="Telegram" />
@@ -956,6 +970,18 @@
         <a class="cs-item" href="https://www.meetup.com/israel-web3-developer-underground/" target="_blank" rel="noopener noreferrer">
           <img class="cs-tile" src="social/meetup.svg" alt="Meetup" />
           <span class="cs-cap">Follow for Events</span>
+        </a>
+        <a class="cs-item" href="https://www.instagram.com/web3devsunderground/" target="_blank" rel="noopener noreferrer">
+          <img class="cs-tile" src="social/instagram-v1.0.svg" alt="Instagram" />
+          <span class="cs-cap">See Our Events</span>
+        </a>
+        <a class="cs-item" href="https://www.facebook.com/profile.php?id=122141061999361669" target="_blank" rel="noopener noreferrer">
+          <img class="cs-tile" src="social/facebook-v1.0.svg" alt="Facebook" />
+          <span class="cs-cap">Follow Our Page</span>
+        </a>
+        <a class="cs-item" href="https://github.com/web3-devs-underground" target="_blank" rel="noopener noreferrer">
+          <img class="cs-tile" src="social/github-v1.0.svg" alt="GitHub" />
+          <span class="cs-cap">Explore Our Code</span>
         </a>
       </div>
     </div>
