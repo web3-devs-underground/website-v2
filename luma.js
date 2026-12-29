@@ -92,7 +92,7 @@
           name: ev.name,
           start_at: ev.start_at,
           timezone: ev.timezone,
-          url: "https://lu.ma/" + ev.url,
+          url: /^https?:\/\//.test(ev.url || "") ? ev.url : "https://lu.ma/" + ev.url,
           cover: ev.cover_url,
           loc: ev.location_type === "offline"
             ? ((ev.geo_address_info && ev.geo_address_info.city) || "In person")
