@@ -4,6 +4,9 @@
     <loc>https://www.web3devs.org/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.web3devs.org/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://www.web3devs.org/he"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.web3devs.org/ru"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.web3devs.org/fr"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.web3devs.org/es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.web3devs.org/"/>
     <lastmod>2026-12-29</lastmod>
   </url>
@@ -11,6 +14,39 @@
     <loc>https://www.web3devs.org/he</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.web3devs.org/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://www.web3devs.org/he"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.web3devs.org/ru"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.web3devs.org/fr"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.web3devs.org/es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.web3devs.org/"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.web3devs.org/ru</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.web3devs.org/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.web3devs.org/he"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.web3devs.org/ru"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.web3devs.org/fr"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.web3devs.org/es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.web3devs.org/"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.web3devs.org/fr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.web3devs.org/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.web3devs.org/he"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.web3devs.org/ru"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.web3devs.org/fr"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.web3devs.org/es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.web3devs.org/"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.web3devs.org/es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.web3devs.org/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.web3devs.org/he"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.web3devs.org/ru"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.web3devs.org/fr"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.web3devs.org/es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.web3devs.org/"/>
     <lastmod>2026-12-29</lastmod>
   </url>

@@ -252,6 +252,8 @@
     if(!stage || !lane || !rulerTrack) return;
 
     var MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    var LNG=document.documentElement.lang||'en';
+    if(LNG!=='en'){ try{ var MF=new Intl.DateTimeFormat(LNG,{month:'short'}); MONTHS=MONTHS.map(function(_,i){return MF.format(new Date(2026,i,15));}); }catch(_){} }
     var CATS=['Meetup','Workshop','Conference','Hackathon','Panel','AMA'];
     var COUNT=12;                       // ~1 per month
     var GLYPH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="M21 16l-5-5L7 20"/></svg>';

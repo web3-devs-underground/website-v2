@@ -8,6 +8,14 @@
   // avoids the browser CORS block that previously forced the snapshot fallback.
   var API = "/api/luma";
   var MAX_CARDS = 3;
+  var LANG = document.documentElement.lang || "en";
+  var T = {
+    en:{inPerson:"In person", online:"Online", none:"No upcoming events yet — open the calendar"},
+    he:{inPerson:"מפגש פיזי", online:"אונליין", none:"עוד אין אירועים קרובים. ללוח האירועים"},
+    ru:{inPerson:"Очно", online:"Онлайн", none:"Ближайших событий пока нет. Открыть календарь"},
+    fr:{inPerson:"En présentiel", online:"En ligne", none:"Pas encore d'événement à venir. Ouvrir le calendrier"},
+    es:{inPerson:"Presencial", online:"En línea", none:"Aún no hay próximos eventos. Abrir el calendario"}
+  }[LANG] || {inPerson:"In person", online:"Online", none:"No upcoming events yet — open the calendar"};
 
   // Snapshot fallback — refresh occasionally (last updated 2026-06-12).
   var SNAPSHOT = [
@@ -31,12 +39,12 @@
   function fmtDate(ev){
     try{
       var d = new Date(ev.start_at);
-      var f = new Intl.DateTimeFormat("en-GB", {
+      var f = new Intl.DateTimeFormat(LANG === "en" ? "en-GB" : LANG, {
         weekday:"short", day:"numeric", month:"short",
         hour:"2-digit", minute:"2-digit", hour12:false,
         timeZone: ev.timezone || "Asia/Jerusalem"
       });
-      return f.format(d).replace(",", " ·");
+      return f.format(d).replace(LANG === "en" ? "," : /,(?=[^,]*$)/, " ·");
     }catch(_){ return ""; }
   }
 
@@ -48,7 +56,7 @@
       empty.className = "ev-empty";
       empty.href = "https://luma.com/web3devs_underground";
       empty.target = "_blank"; empty.rel = "noopener noreferrer";
-      empty.textContent = "No upcoming events yet — open the calendar";
+      empty.textContent = T.none;
       grid.appendChild(empty);
       return;
     }
@@ -95,8 +103,8 @@
           url: /^https?:\/\//.test(ev.url || "") ? ev.url : "https://lu.ma/" + ev.url,
           cover: ev.cover_url,
           loc: ev.location_type === "offline"
-            ? ((ev.geo_address_info && ev.geo_address_info.city) || "In person")
-            : "Online"
+            ? ((ev.geo_address_info && ev.geo_address_info.city) || T.inPerson)
+            : T.online
         };
       })
       .sort(function(a,b){ return a.start_at < b.start_at ? -1 : 1; });
