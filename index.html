@@ -61,7 +61,10 @@
     "https://www.linkedin.com/company/israel-web3-developer-underground/",
     "https://luma.com/web3devs_underground",
     "https://www.meetup.com/israel-web3-developer-underground/",
-    "https://t.me/+-sEflgfrqDoyYWVk"
+    "https://t.me/+-sEflgfrqDoyYWVk",
+    "https://www.instagram.com/web3devsunderground/",
+    "https://www.facebook.com/profile.php?id=61590850073013",
+    "https://github.com/web3-devs-underground"
   ]
 }
 </script>
@@ -684,6 +687,18 @@
     .stage{height:clamp(380px,62vh,520px);}
     .hint{bottom:104px;}
   }
+  /* ---- newer networks: second row, same tiles, "New" mark ---- */
+  .comm-social-new .cs-item{position:relative;}
+  .comm-social-new .cs-item:first-child{grid-column-start:2;}
+  .cs-new{position:absolute;top:-9px;inset-inline-end:12px;z-index:1;padding:3px 10px;border-radius:20px;background:#FF1516;color:#fff;
+    font-family:var(--disp);font-weight:500;font-size:12px;line-height:16px;}
+  @media (max-width:768px){
+    .comm-social-new{grid-template-columns:repeat(3,1fr);gap:12px;}
+    .comm-social-new .cs-item:first-child{grid-column-start:auto;}
+    .comm-social-new .cs-cap{font-size:13px;}
+    .comm-social-new .cs-new{inset-inline-end:8px;padding:2px 8px;font-size:11px;}
+  }
+
   /* ---- language menu ---- */
   .lang{position:relative;font-family:var(--disp);font-size:15px;color:var(--ink);}
   .lang summary{display:flex;align-items:center;gap:6px;height:32px;cursor:pointer;list-style:none;opacity:.82;transition:opacity .16s ease;}
@@ -1101,6 +1116,23 @@
         <a class="cs-item" href="https://www.meetup.com/israel-web3-developer-underground/" target="_blank" rel="noopener noreferrer">
           <img class="cs-tile" src="social/meetup.svg" alt="Meetup" />
           <span class="cs-cap">Follow for Events</span>
+        </a>
+      </div>
+      <div class="comm-social comm-social-new">
+        <a class="cs-item" href="https://www.instagram.com/web3devsunderground/" target="_blank" rel="noopener noreferrer">
+          <span class="cs-new">New</span>
+          <img class="cs-tile" src="social/instagram-v1.0.svg" alt="Instagram" />
+          <span class="cs-cap">See Our Events</span>
+        </a>
+        <a class="cs-item" href="https://www.facebook.com/profile.php?id=61590850073013" target="_blank" rel="noopener noreferrer">
+          <span class="cs-new">New</span>
+          <img class="cs-tile" src="social/facebook-v1.0.svg" alt="Facebook" />
+          <span class="cs-cap">Follow Our Page</span>
+        </a>
+        <a class="cs-item" href="https://github.com/web3-devs-underground" target="_blank" rel="noopener noreferrer">
+          <span class="cs-new">New</span>
+          <img class="cs-tile" src="social/github-v1.0.svg" alt="GitHub" />
+          <span class="cs-cap">Explore Our Code</span>
         </a>
       </div>
     </div>
