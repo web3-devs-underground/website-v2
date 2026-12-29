@@ -260,7 +260,7 @@
 
     // tunables
     var LERP=0.10;            // scroll momentum
-    var WHEEL_SENS=0.00050;   // wheel delta -> progress
+    var WHEEL_SENS=0.00050*Math.min(1,43/Math.max(1,(window.W3D_EVENTS||[]).length)); // wheel delta -> progress (same swipe speed however many photos)
     var SNAP_IDLE=150;        // ms of stillness before month-snap
     var SMOOTH_V=0.16;        // velocity smoothing
     var ROT_GAIN=0.42;        // px/frame -> degrees of 3D turn
