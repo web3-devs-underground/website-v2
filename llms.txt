@@ -2,11 +2,12 @@
 
 > Israel's largest developer-led Web3 community — meetups, talks, and 15,000+ subscribers. Connect. Learn. Build.
 
-Web3 Devs Underground (web3devs.org) is a community for blockchain and decentralized-technology developers and builders in Israel. Founded in 2022 by Roy Osherove and Shauli Rejwan, it runs regular in-person meetups and conference talks featuring speakers from leading Web3 companies (e.g. StarkWare, Chainlink, Stellar, Mina, Aztec, Check Point and more). As of December 2026: 15,000+ subscribers across Luma, Meetup, Telegram and X, 11,600+ attendees in 2025, 70+ events since 2022, 100+ talks and sessions on YouTube, 40,000+ video and livestream views, 100,000+ minutes of content watched in 2026, and a 4.9-star Meetup rating (87 ratings).
+Web3 Devs Underground (web3devs.org) is a community for blockchain and decentralized-technology developers and builders in Israel. Founded in 2022 by Roy Osherove and Shauli Rejwan, it runs regular in-person meetups and conference talks featuring speakers from leading Web3 companies (e.g. StarkWare, Chainlink, Stellar, Mina, Aztec, Check Point and more). As of December 2026: 15,000+ subscribers across Luma, Meetup, Telegram and X, 11,600+ attendees in 2025, 70+ events since 2022, 100+ talks and sessions on YouTube, 40,000+ video and livestream views, 100,000+ minutes of content watched, and a 4.9-star Meetup rating (87 ratings).
 
 ## Pages
-- [Home](https://web3devs.org/): events, featured speakers, team, and how to join the community.
-- [Careers](https://web3devs.org/careers): Web3 & blockchain job openings shared by companies in the community, plus a talent pool where developers can submit their profile.
+- [Home](https://www.web3devs.org/): events, featured speakers, team, and how to join the community.
+- [Hebrew / עברית](https://www.web3devs.org/he): the community in Hebrew, with events, topics and FAQ.
+- [Careers](https://www.web3devs.org/careers): Web3 & blockchain job openings shared by companies in the community, plus a talent pool where developers can submit their profile.
 
 ## Key links
 - Events calendar (Luma): https://luma.com/web3devs_underground

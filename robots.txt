@@ -40,4 +40,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://web3devs.org/sitemap.xml
+Sitemap: https://www.web3devs.org/sitemap.xml
