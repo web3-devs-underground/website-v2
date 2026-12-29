@@ -290,6 +290,7 @@
         media.appendChild(img);
         var cap=document.createElement('span'); cap.className='cap';
         cap.textContent=(ev.event||'Event')+' · '+MONTHS[monthIdx]+' '+d.getDate();
+        cap.style.cssText='white-space:normal;max-width:calc(100% - 22px);box-sizing:border-box;line-height:1.35'; // long names wrap inside narrow cards
         media.appendChild(cap);
         el.appendChild(media); lane.appendChild(el);
         var asp=(ev.w&&ev.h)?clamp(ev.w/ev.h,0.66,1.5):lerp(0.66,1.5,seeded(i+5.5));
