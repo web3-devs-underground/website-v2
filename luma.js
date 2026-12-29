@@ -14,7 +14,8 @@
     he:{inPerson:"מפגש פיזי", online:"אונליין", none:"עוד אין אירועים קרובים. ללוח האירועים"},
     ru:{inPerson:"Очно", online:"Онлайн", none:"Ближайших событий пока нет. Открыть календарь"},
     fr:{inPerson:"En présentiel", online:"En ligne", none:"Pas encore d'événement à venir. Ouvrir le calendrier"},
-    es:{inPerson:"Presencial", online:"En línea", none:"Aún no hay próximos eventos. Abrir el calendario"}
+    es:{inPerson:"Presencial", online:"En línea", none:"Aún no hay próximos eventos. Abrir el calendario"},
+    de:{inPerson:"Vor Ort", online:"Online", none:"Noch keine kommenden Events. Zum Kalender"}
   }[LANG] || {inPerson:"In person", online:"Online", none:"No upcoming events yet — open the calendar"};
 
   // Snapshot fallback — refresh occasionally (last updated 2026-06-12).

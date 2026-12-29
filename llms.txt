@@ -10,6 +10,7 @@ Web3 Devs Underground (web3devs.org) is a community for blockchain and decentral
 - [Russian / Русский](https://www.web3devs.org/ru): the full site in Russian.
 - [French / Français](https://www.web3devs.org/fr): the full site in French.
 - [Spanish / Español](https://www.web3devs.org/es): the full site in Spanish.
+- [German / Deutsch](https://www.web3devs.org/de): the full site in German.
 - [Careers](https://www.web3devs.org/careers): Web3 & blockchain job openings shared by companies in the community, plus a talent pool where developers can submit their profile.
 
 ## Key links
