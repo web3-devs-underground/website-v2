@@ -1,4 +1,36 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/#about",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/events",
+      "destination": "/#meetus",
+      "permanent": true
+    },
+    {
+      "source": "/resources",
+      "destination": "/#watch",
+      "permanent": true
+    },
+    {
+      "source": "/become-sponsor",
+      "destination": "https://masterkey.fillout.com/sponsor",
+      "permanent": true
+    }
+  ]
 }

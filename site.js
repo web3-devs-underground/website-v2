@@ -252,13 +252,15 @@
     if(!stage || !lane || !rulerTrack) return;
 
     var MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    var LNG=document.documentElement.lang||'en';
+    if(LNG!=='en'){ try{ var MF=new Intl.DateTimeFormat(LNG,{month:'short'}); MONTHS=MONTHS.map(function(_,i){return MF.format(new Date(2026,i,15));}); }catch(_){} }
     var CATS=['Meetup','Workshop','Conference','Hackathon','Panel','AMA'];
     var COUNT=12;                       // ~1 per month
     var GLYPH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="M21 16l-5-5L7 20"/></svg>';
 
     // tunables
     var LERP=0.10;            // scroll momentum
-    var WHEEL_SENS=0.00050;   // wheel delta -> progress
+    var WHEEL_SENS=0.00050*Math.min(1,43/Math.max(1,(window.W3D_EVENTS||[]).length)); // wheel delta -> progress (same swipe speed however many photos)
     var SNAP_IDLE=150;        // ms of stillness before month-snap
     var SMOOTH_V=0.16;        // velocity smoothing
     var ROT_GAIN=0.42;        // px/frame -> degrees of 3D turn
@@ -288,6 +290,7 @@
         media.appendChild(img);
         var cap=document.createElement('span'); cap.className='cap';
         cap.textContent=(ev.event||'Event')+' · '+MONTHS[monthIdx]+' '+d.getDate();
+        cap.style.cssText='white-space:normal;max-width:calc(100% - 22px);box-sizing:border-box;line-height:1.35'; // long names wrap inside narrow cards
         media.appendChild(cap);
         el.appendChild(media); lane.appendChild(el);
         var asp=(ev.w&&ev.h)?clamp(ev.w/ev.h,0.66,1.5):lerp(0.66,1.5,seeded(i+5.5));

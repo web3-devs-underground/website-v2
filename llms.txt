@@ -2,11 +2,16 @@
 
 > Israel's largest developer-led Web3 community — meetups, talks, and 15,000+ subscribers. Connect. Learn. Build.
 
-Web3 Devs Underground (web3devs.org) is a community for blockchain and decentralized-technology developers and builders in Israel. Founded in 2022 by Roy Osherove and Shauli Rejwan, it runs regular in-person meetups and conference talks featuring speakers from leading Web3 companies (e.g. StarkWare, Chainlink, Stellar, Mina, Aztec, Check Point and more). As of December 2026: 15,000+ subscribers across Luma, Meetup, Telegram and X, 11,600+ attendees in 2025, 70+ events since 2022, 100+ talks and sessions on YouTube, 40,000+ video and livestream views, 100,000+ minutes of content watched in 2026, and a 4.9-star Meetup rating (87 ratings).
+Web3 Devs Underground (web3devs.org) is a community for blockchain and decentralized-technology developers and builders in Israel. Founded in 2022 by Roy Osherove and Shauli Rejwan, it runs regular in-person meetups and conference talks featuring speakers from leading Web3 companies (e.g. StarkWare, Chainlink, Stellar, Mina, Aztec, Check Point and more). As of December 2026: 15,000+ subscribers across Luma, Meetup, Telegram and X, 125,000+ impressions a year on X and LinkedIn, 70+ events since 2022, 100+ talks and sessions on YouTube, 40,000+ video and livestream views, 100,000+ minutes of content watched, and a 4.9-star Meetup rating (87 ratings).
 
 ## Pages
-- [Home](https://web3devs.org/): events, featured speakers, team, and how to join the community.
-- [Careers](https://web3devs.org/careers): Web3 & blockchain job openings shared by companies in the community, plus a talent pool where developers can submit their profile.
+- [Home](https://www.web3devs.org/): events, featured speakers, team, and how to join the community.
+- [Hebrew / עברית](https://www.web3devs.org/he): the full site in Hebrew.
+- [Russian / Русский](https://www.web3devs.org/ru): the full site in Russian.
+- [French / Français](https://www.web3devs.org/fr): the full site in French.
+- [Spanish / Español](https://www.web3devs.org/es): the full site in Spanish.
+- [German / Deutsch](https://www.web3devs.org/de): the full site in German.
+- [Careers](https://www.web3devs.org/careers): Web3 & blockchain job openings shared by companies in the community, plus a talent pool where developers can submit their profile.
 
 ## Key links
 - Events calendar (Luma): https://luma.com/web3devs_underground
@@ -16,7 +21,7 @@ Web3 Devs Underground (web3devs.org) is a community for blockchain and decentral
 - LinkedIn: https://www.linkedin.com/company/israel-web3-developer-underground/
 - X / Twitter: https://x.com/Web3_Devs
 - Instagram: https://www.instagram.com/web3devsunderground/
-- Facebook: https://www.facebook.com/profile.php?id=122141061999361669
+- Facebook: https://www.facebook.com/profile.php?id=61590850073013
 - GitHub: https://github.com/web3-devs-underground
 - Community survey (about 5 minutes): https://masterkey.fillout.com/t/1WWoJJ4pcsus
 - Contact: web3devsunderground@gmail.com
@@ -26,5 +31,6 @@ Web3 Devs Underground (web3devs.org) is a community for blockchain and decentral
 - Founded: 2022
 - Founders: Roy Osherove, Shauli Rejwan
 - Location / area served: Israel
-- Focus: blockchain, web3, decentralized technology — developer meetups, talks, hiring
+- Audience: developers, founders and builders in Israel, with engineers, investors and academics
+- Focus: crypto, blockchain, Web3, smart contracts, cryptography, zero-knowledge proofs, post-quantum, security, DeFi and fintech — developer meetups, talks, hiring
 - Tagline: Connect. Learn. Build.
