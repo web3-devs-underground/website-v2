@@ -23,5 +23,6 @@ Web3 Devs Underground (web3devs.org) is a community for blockchain and decentral
 - Founded: 2022
 - Founders: Roy Osherove, Shauli Rejwan
 - Location / area served: Israel
-- Focus: blockchain, web3, decentralized technology — developer meetups, talks, hiring
+- Audience: developers, founders and builders in Israel, with engineers, investors and academics
+- Focus: crypto, blockchain, Web3, smart contracts, cryptography, zero-knowledge proofs, post-quantum, security, DeFi and fintech — developer meetups, talks, hiring
 - Tagline: Connect. Learn. Build.
