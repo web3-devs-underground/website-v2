@@ -619,6 +619,8 @@
       mask-image:linear-gradient(to right,#fff 88%,transparent 100%);}
     .nav-links::-webkit-scrollbar{display:none;}
     .nav-links > a{white-space:nowrap;flex:none;}
+    /* the fade-in start offset is clipped by this scroll row, so the links never revealed on phones */
+    .nav .nav-links > a.reveal{opacity:1;transform:none;filter:none;}
     .nav-social-mobile{display:inline-flex;flex:none;margin-left:auto;}
     .hero{padding-top:64px;}
     .hero-head{width:max-content;max-width:100%;margin:0 auto;text-align:left;}
