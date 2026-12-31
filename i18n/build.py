@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""i18n/build.py - v1.3 - builds he.html, ru.html, fr.html, es.html and de.html from index.html.
+"""i18n/build.py - v1.4 - builds he.html, ru.html, fr.html, es.html and de.html from index.html.
 index.html (English) is the only page to edit. After any change to it run: python3 i18n/build.py
-Translations live in i18n/strings-v1.3.tsv (English, or how it starts, then he, ru, fr, es, de).
+Translations live in i18n/strings-v1.4.tsv (English, or how it starts, then he, ru, fr, es, de).
 The build stops if index.html has visible text with no translation, so no page goes out half translated."""
 import html, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -36,7 +36,7 @@ KEEP = {'Shauli Rejwan','Roy Osherove','Amit Shilo','Eden Luttenberg','Alon Ben 
  'Boaz Bechar','Daria Nik','luma','✦','“','”','web3devsunderground@gmail.com','X','YouTube','LinkedIn','MasterKey','Telegram','Meetup','Instagram','Facebook','GitHub',
  'Web3 Devs Underground','Web3 Devs Underground — Powered by MasterKey','English','עברית','Русский','Français','Español','Deutsch','EN','Language',
  'Q-Day for Bitcoin: What Breaks and How Migration Will Work','Web3 Security: Auditing, Exploits & Defenses — with Hacken','Q&A with Tsahi Zidenberg | WASM in Arbitrum'}
-rows = [l.split('\t') for l in (ROOT/'i18n/strings-v1.3.tsv').read_text(encoding='utf-8').splitlines() if l.strip()]
+rows = [l.split('\t') for l in (ROOT/'i18n/strings-v1.4.tsv').read_text(encoding='utf-8').splitlines() if l.strip()]
 assert all(len(r) == 6 for r in rows)
 exact = {r[0]: r[1:] for r in rows}
 assert len(exact) == len(rows), 'duplicate English string'
@@ -108,7 +108,7 @@ def build(lang):
              'isPartOf': {'@type': 'WebSite', 'url': f'{W}/', 'name': 'Web3 Devs Underground'}, 'about': {'@id': f'{W}/#organization'}}
         return '<script type="application/ld+json">\n' + json.dumps(d, ensure_ascii=False, indent=1) + '\n</script>'
     head = re.sub(r'<script type="application/ld\+json">(.*?)</script>', ld, head, flags=re.S)
-    return head.replace('<!DOCTYPE html>', f'<!DOCTYPE html>\n<!-- built by i18n/build.py from index.html: edit index.html and i18n/strings-v1.3.tsv, not this file -->', 1) + body
+    return head.replace('<!DOCTYPE html>', f'<!DOCTYPE html>\n<!-- built by i18n/build.py from index.html: edit index.html and i18n/strings-v1.4.tsv, not this file -->', 1) + body
 
 out = {l: build(l) for l in LANGS}
 if missing: sys.exit('No translation for:\n- ' + '\n- '.join(sorted(missing)))
