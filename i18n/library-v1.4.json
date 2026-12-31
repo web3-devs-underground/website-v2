@@ -1,21 +1,21 @@
 {
- "version": "1.3",
+ "version": "1.4",
  "ui": {
   "title": [
    "Content Library: Web3, cryptography, quantum and fintech talks | Web3 Devs Underground",
    "מילון התוכן: הרצאות על Web3, קריפטוגרפיה, קוונטים ופינטק | Web3 Devs Underground"
   ],
   "desc": [
-   "79 full talks from Israel’s Web3 developer community, sorted by topic: AI agents, security, quantum, cryptography, founders, blockchain and fintech. Free to watch.",
-   "79 הרצאות מלאות של קהילת מפתחי ה־Web3 בישראל, מסודרות לפי נושא: סוכני AI, אבטחה, קוונטים, קריפטוגרפיה, יזמות, בלוקצ׳יין ופינטק. צפייה ללא עלות."
+   "80 full talks from Israel’s Web3 developer community, sorted by topic: AI agents, security, quantum, cryptography, founders, blockchain and fintech. Free to watch.",
+   "80 הרצאות מלאות של קהילת מפתחי ה־Web3 בישראל, מסודרות לפי נושא: סוכני AI, אבטחה, קוונטים, קריפטוגרפיה, יזמות, בלוקצ׳יין ופינטק. צפייה ללא עלות."
   ],
   "h1": [
    "Our Content Library",
    "מילון התוכן שלנו"
   ],
   "sub": [
-   "79 talks from our stage, sorted by topic and free to watch. Pick a subject, or search for a speaker.",
-   "79 הרצאות מהבמה שלנו, מסודרות לפי נושא וחופשיות לצפייה. בחרו נושא, או חפשו דובר או דוברת."
+   "80 talks from our stage, sorted by topic and free to watch. Pick a subject, or search for a speaker.",
+   "80 הרצאות מהבמה שלנו, מסודרות לפי נושא וחופשיות לצפייה. בחרו נושא, או חפשו דובר או דוברת."
   ],
   "ph": [
    "Search a topic, a speaker or a company",
@@ -54,16 +54,16 @@
   {
    "id": "start",
    "name": [
-    "Start Here: Our Top Talks",
-    "להתחיל כאן: ההרצאות המובילות שלנו"
+    "Start Here: Our Top 10 Talks",
+    "להתחיל כאן: עשר ההרצאות המובילות"
    ],
    "chip": [
     "Start here",
     "להתחיל כאן"
    ],
    "text": [
-    "Talks we’re proud of, with people who shape this field. New to the community? Pull up a chair and start with any of them.",
-    "הרצאות שאנחנו גאים בהן, עם אנשים שמעצבים את התחום. חדשים בקהילה? תרגישו בבית ותתחילו מכל אחת מהן."
+    "Ten talks we’re proud of, with people who shape this field. New to the community? Pull up a chair and start with any of them.",
+    "עשר הרצאות שאנחנו גאים בהן, עם אנשים שמעצבים את התחום. חדשים בקהילה? תרגישו בבית ותתחילו מכל אחת מהן."
    ],
    "videos": [
     "G4_n7HP3Ky0",
@@ -71,6 +71,7 @@
     "UOOOwTs5woQ",
     "rSDv1cX47eE",
     "YQpQXEUN7A4",
+    "__NAmJOVTo4",
     "NZkeAPeLl0A",
     "j7IdANma2yA",
     "kzF4DueCqeY",
@@ -268,6 +269,7 @@
     "יום שלם של מחקר בלוקצ׳יין באוניברסיטת בן־גוריון, 2026. כל הרצאה היא סרטון נפרד, כך שאפשר לקפוץ ישר לזו שמעניינת אתכם."
    ],
    "videos": [
+    "__NAmJOVTo4",
     "UOOOwTs5woQ",
     "hVdjaEgDZuc",
     "8HRvWRVv2jI",
@@ -355,6 +357,13 @@
    "len": "2:21:23",
    "find": "backed kraken tres fireblocks vintage rapyd quantum art selah soda labs acquisition fundraising",
    "cover": "Exiting 2026"
+  },
+  "__NAmJOVTo4": {
+   "title": "The welfare of EIP-1559 with patient bidders",
+   "who": "Prof. Noam Nisan, Hebrew University and StarkWare",
+   "len": "57:24",
+   "find": "ethereum fees mechanism design mid-chain",
+   "cover": "Noam Nisan"
   },
   "NZkeAPeLl0A": {
    "title": "Quantum, privacy, space and the future of blockchains",
@@ -814,7 +823,7 @@
   },
   "brCCRgMkISw": {
    "title": "The full day, part 2",
-   "who": "Sessions 3 and 4, and Yehuda Lindell",
+   "who": "Sessions 3 and 4, Noam Nisan and Yehuda Lindell",
    "len": "3:48:09",
    "find": "",
    "cover": "Full day: part 2"
