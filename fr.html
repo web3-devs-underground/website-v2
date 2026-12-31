@@ -251,6 +251,10 @@
   .nav-right{display:flex;align-items:center;gap:24px;}
   .nav-social{display:inline-flex;align-items:center;gap:6px;}
   .nav-social-mobile{display:none;}
+  /* six menu items: keep each on one line on small laptops and tablets */
+  @media (min-width:769px) and (max-width:1180px){ .nav-inner > .nav-links{gap:20px;white-space:nowrap;} }
+  @media (min-width:769px) and (max-width:1100px){ .nav-social-desktop{display:none;} }
+  @media (min-width:769px) and (max-width:960px){ .nav-inner{grid-template-columns:auto minmax(0,1fr) auto;} .nav-inner > .nav-links{gap:14px;font-size:15px;max-width:100%;overflow-x:auto;scrollbar-width:none;} }
   .nav-links.nofade{-webkit-mask-image:none!important;mask-image:none!important;}
   .nsoc{display:flex;align-items:center;justify-content:center;width:32px;height:32px;color:#f4f2ef;opacity:.82;transition:opacity .16s ease;}
   .nsoc:hover{opacity:1;}
@@ -808,6 +812,7 @@
     <div class="nav-links">
       <a class="reveal" href="https://luma.com/web3devs_underground" target="_blank" rel="noopener noreferrer">Événements</a>
       <a class="reveal" href="library" hreflang="en">Bibliothèque</a>
+      <a class="reveal" href="hall-of-fame" hreflang="en">Hall of Fame</a>
       <a class="reveal" href="careers.html" hreflang="en">Carrières</a>
       <a class="reveal" href="#about">À propos</a>
       <a class="reveal" href="#contact">Contact</a>
