@@ -79,6 +79,7 @@ def build(lang):
     body = one(body, f'hreflang="{lang}" lang="{lang}"', f'hreflang="{lang}" lang="{lang}" aria-current="true"')
     body = body.replace('href="careers.html"', 'href="careers.html" hreflang="en"')
     body = body.replace('href="library"', 'href="library-he"' if lang == 'he' else 'href="library" hreflang="en"')
+    body = body.replace('href="hall-of-fame"', 'href="hall-of-fame-he"' if lang == 'he' else 'href="hall-of-fame" hreflang="en"')
     body = re.sub('\x00(\\d+)\x00', lambda m: held[int(m[1])], body)
     if lang == 'he':  # WebShalom link and credit to Dean Shaked: Hebrew site only, in the videos section and the footer
         X = 'target="_blank" rel="noopener noreferrer"'
@@ -116,5 +117,5 @@ for l, s in out.items(): (ROOT/f'{l}.html').write_text(s, encoding='utf-8'); pri
 alts = ''.join(f'    <xhtml:link rel="alternate" hreflang="{a}" href="{W}{u}"/>\n' for a, u in [('en', '/')] + [(l, '/'+l) for l in LANGS] + [('x-default', '/')])
 import datetime
 day = datetime.date.today().isoformat()
-urls = ''.join(f'  <url>\n    <loc>{W}{p}</loc>\n{alts if p in ['/'] + ['/'+l for l in LANGS] else ""}    <lastmod>{day}</lastmod>\n  </url>\n' for p in ['/'] + ['/'+l for l in LANGS] + ['/library', '/library-he', '/careers'])
+urls = ''.join(f'  <url>\n    <loc>{W}{p}</loc>\n{alts if p in ['/'] + ['/'+l for l in LANGS] else ""}    <lastmod>{day}</lastmod>\n  </url>\n' for p in ['/'] + ['/'+l for l in LANGS] + ['/library', '/library-he', '/hall-of-fame', '/hall-of-fame-he', '/careers'])
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + urls + '</urlset>\n', encoding='utf-8')

@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""i18n/library_build.py - v1.3 - builds library.html (English) and library-he.html (Hebrew).
-Edit the talks in i18n/library-v1.3.json, never the two pages. Nav, footer and base styles come from index.html.
+"""i18n/library_build.py - v1.4 - builds library.html (English) and library-he.html (Hebrew).
+Edit the talks in i18n/library-v1.4.json, never the two pages. Nav, footer and base styles come from index.html.
 Run after any change: python3 i18n/library_build.py"""
 import html, json, pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 W = 'https://www.web3devs.org'
-D = json.loads((ROOT/'i18n/library-v1.3.json').read_text(encoding='utf-8'))
+D = json.loads((ROOT/'i18n/library-v1.4.json').read_text(encoding='utf-8'))
 E = lambda s: html.escape(s, quote=True)
 LOGOS = dict(coinbase=('coinbase.svg','#0052ff'), kaspa=('kaspa.png','#0e0e0e'), starkware=('starkware.svg','#2b2d6e'), rapyd=('rapyd.svg','#0e0e0e'),
  kritt=('kritt-v1.0.png','#0e0e0e'), hacken=('hacken.svg','#0e0e0e'), fireblocks=('fireblocks.svg','#0e0e0e'), zama=('zama.svg','#f4f2ef'),
@@ -128,7 +128,7 @@ def page(lang):
                      'about': {'@id': W+'/#organization'}, 'hasPart': [{'@type': 'ItemList', 'name': s['name'][i], 'numberOfItems': len(s['videos'])} for s in D['series']]}, ensure_ascii=False)
     m = lambda k, v: f'<meta {k} content="{E(v)}">\n'
     return f'''<!DOCTYPE html>
-<!-- built by i18n/library_build.py from i18n/library-v1.3.json: edit that file, not this one -->
+<!-- built by i18n/library_build.py from i18n/library-v1.4.json: edit that file, not this one -->
 <html lang="{lang}"{' dir="rtl"' if lang == 'he' else ''}>
 <head>
 <meta charset="UTF-8">

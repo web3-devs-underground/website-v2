@@ -1,0 +1,374 @@
+{
+ "version": "1.1",
+ "ui": {
+  "title": [
+   "Hall of Fame: the people and companies of Web3 Devs Underground",
+   "היכל התהילה: האנשים והחברות של Web3 Devs Underground"
+  ],
+  "desc": [
+   "The speakers who took our stage since 2022, the volunteers who built the community, and the companies that stood with us.",
+   "הדוברים והדוברות שעלו לבמה שלנו מאז 2022, המתנדבים והמתנדבות שבנו את הקהילה, והחברות שליוו אותנו."
+  ],
+  "h1": [
+   "Hall of Fame",
+   "היכל התהילה"
+  ],
+  "sub": [
+   "The people who took our stage, each with a medal of their own. Pick one to see their talks.",
+   "האנשים שעלו לבמה שלנו, ולכל אחד ואחת מדליה משלהם. בחרו מדליה כדי לראות את ההרצאות."
+  ],
+  "ph": [
+   "Search a name, a company or a year",
+   "חיפוש לפי שם, חברה או שנה"
+  ],
+  "any": [
+   "Surprise me",
+   "הפתיעו אותי"
+  ],
+  "topics": [
+   "Topics",
+   "נושאים"
+  ],
+  "all": [
+   "Everyone",
+   "כולם"
+  ],
+  "watch": [
+   "Watch",
+   "לצפייה"
+  ],
+  "prev": [
+   "Previous",
+   "הקודם"
+  ],
+  "next": [
+   "Next",
+   "הבא"
+  ],
+  "close": [
+   "Close",
+   "סגירה"
+  ],
+  "dlg": [
+   "Speaker",
+   "פרטי הדובר או הדוברת"
+  ],
+  "none": [
+   "Nobody here by that name yet. Try another word.",
+   "עוד אין כאן שם כזה. נסו מילה אחרת."
+  ],
+  "you": [
+   "Your medal",
+   "המדליה שלכם"
+  ],
+  "you2": [
+   "Apply to speak",
+   "הגישו הצעה להרצאה"
+  ],
+  "j1": [
+   "Speakers",
+   "דוברים"
+  ],
+  "j2": [
+   "Thank you",
+   "תודה"
+  ],
+  "j3": [
+   "Companies",
+   "חברות"
+  ],
+  "spin": [
+   "Drag to spin",
+   "גררו כדי לסובב"
+  ],
+  "left": [
+   "Turn left",
+   "סיבוב שמאלה"
+  ],
+  "right": [
+   "Turn right",
+   "סיבוב ימינה"
+  ],
+  "ring": [
+   "Ring of speaker medals. Drag it or use the arrow keys to turn it.",
+   "טבעת המדליות של הדוברים. אפשר לגרור אותה או לסובב עם מקשי החצים."
+  ],
+  "norec": [
+   "No recording",
+   "אין הקלטה"
+  ],
+  "th": [
+   "A huge thank you",
+   "תודה ענקית"
+  ],
+  "ths": [
+   "Behind every talk there are people who gave this community their time and their heart. We are who we are today because of you.",
+   "מאחורי כל הרצאה יש אנשים שנתנו לקהילה מהזמן ומהלב שלהם. הקהילה היא מה שהיא היום בזכותכם."
+  ],
+  "ch": [
+   "The companies around us",
+   "החברות שסביבנו"
+  ],
+  "chs": [
+   "Hosts, partners, media, and the companies our speakers come from. Pick a company to see who spoke from there.",
+   "מארחים, שותפים, תקשורת, והחברות שמהן מגיעים הדוברים שלנו. בחרו חברה כדי לראות מי דיבר משם."
+  ]
+ },
+ "topics": {
+  "res": [
+   "Research",
+   "מחקר"
+  ],
+  "crypto": [
+   "Cryptography",
+   "קריפטוגרפיה"
+  ],
+  "sec": [
+   "Security",
+   "אבטחה"
+  ],
+  "btc": [
+   "Bitcoin",
+   "ביטקוין"
+  ],
+  "eth": [
+   "Ethereum & scaling",
+   "Ethereum וסקיילינג"
+  ],
+  "ai": [
+   "AI agents",
+   "סוכני AI"
+  ],
+  "found": [
+   "Founders & investors",
+   "יזמים ומשקיעים"
+  ],
+  "build": [
+   "Builders",
+   "בילדרים"
+  ]
+ },
+ "speakers": [
+  {"id": "eli-ben-sasson", "name": "Eli Ben-Sasson", "role": "Founder", "org": "StarkWare", "tags": ["crypto", "eth", "found"], "logo": "starkware", "talks": [{"date": "2026-10-25", "title": "Building through the shift", "video": "rSDv1cX47eE"}], "photo": true, "find": ["אלי בן ששון"]},
+  {"id": "yehuda-lindell", "name": "Yehuda Lindell", "role": "Head of Cryptography", "org": "Coinbase", "tags": ["crypto", "sec", "res"], "logo": "coinbase", "talks": [{"date": "2025-06-26", "title": "MPC wallets: inside Coinbase's open-source library", "video": "G4_n7HP3Ky0"}], "photo": true, "find": ["יהודה לינדל"]},
+  {"id": "benny-pinkas", "name": "Prof. Benny Pinkas", "role": "Professor and researcher", "org": "Bar-Ilan University, Aptos", "tags": ["crypto", "res"], "talks": [{"date": "2024-05-27", "title": "On-chain randomness, built with Aptos", "video": "w04ov7LG8ls"}], "photo": true, "find": ["בני פנקס"]},
+  {"id": "yonatan-sompolinsky", "name": "Yonatan Sompolinsky", "role": "Researcher", "org": "Harvard, Kaspa", "tags": ["res", "btc"], "logo": "kaspa", "talks": [{"date": "2026-10-26", "title": "Opening the strategic Pandora box", "video": "UOOOwTs5woQ"}, {"date": "2026-10-26", "title": "Mid-Chain: the closing panel", "video": "mZ5zCGskUNU"}], "photo": true, "find": ["יונתן סומפולינסקי"]},
+  {"id": "rafael-pass", "name": "Rafael Pass", "role": "Professor", "org": "Cornell Tech, Technion, Tel Aviv University", "tags": ["crypto", "res"], "talks": [{"date": "2026-10-26", "title": "The economics of proof of useful work", "video": "8HRvWRVv2jI"}], "photo": true, "find": ["רפאל פס"]},
+  {"id": "steven-goldfeder", "name": "Steven Goldfeder", "role": "Co-founder & CEO", "org": "Offchain Labs (Arbitrum)", "tags": ["eth", "found"], "logo": "arbitrum", "talks": [{"date": "2025-12-24", "title": "The future of DeFi, RWA and entrepreneurship", "video": "SfZv4UzO8MQ"}, {"date": "2026-01-21", "title": "10 key lessons from building Ethereum's leading L2", "video": "krXXwbJxCXw"}], "photo": true, "find": ["סטיבן גולדפדר"]},
+  {"id": "noam-nisan", "name": "Prof. Noam Nisan", "role": "Professor", "org": "Hebrew University, StarkWare", "tags": ["res", "eth"], "talks": [{"date": "2026-10-26", "title": "The welfare of EIP-1559 with patient bidders", "video": "__NAmJOVTo4"}], "photo": true, "find": ["נועם ניסן"]},
+  {"id": "aviv-zohar", "name": "Aviv Zohar", "role": "Professor", "org": "Hebrew University", "tags": ["res", "btc"], "talks": [{"date": "2026-10-26", "title": "Aetherweave: robust peer discovery", "video": "hVdjaEgDZuc"}], "photo": true, "find": ["אביב זוהר"]},
+  {"id": "ittay-eyal", "name": "Ittay Eyal", "role": "Associate Professor; CEO of Cadabra Systems", "org": "Technion", "tags": ["res", "sec"], "talks": [{"date": "2026-10-26", "title": "Mid-Chain: the closing panel", "video": "mZ5zCGskUNU"}, {"date": "2026-11-04", "title": "The 2026 Binance hack, analyzed live", "video": "rFc_fibIKgk"}], "photo": true, "find": ["איתי אייל"]},
+  {"id": "adam-levi", "name": "Adam Levi, Ph.D.", "role": "Co-founder", "org": "Backed (acquired by Kraken)", "tags": ["found"], "talks": [{"date": "2025-12-24", "title": "The future of DeFi, RWA and entrepreneurship", "video": "SfZv4UzO8MQ"}, {"date": "2026-12-30", "title": "Exiting 2026: the exits panel", "video": "YQpQXEUN7A4"}], "photo": true, "find": ["אדם לוי"]},
+  {"id": "arkady-karpman", "name": "Arkady Karpman", "role": "Co-founder & CTO", "org": "Rapyd", "tags": ["found"], "logo": "rapyd", "talks": [{"date": "2025-12-24", "title": "Best practices for technical founders", "video": "SfZv4UzO8MQ"}, {"date": "2026-10-25", "title": "Building through the shift", "video": "rSDv1cX47eE"}, {"date": "2026-12-30", "title": "Exiting 2026: the raises panel", "video": "YQpQXEUN7A4"}], "photo": true, "find": ["ארקדי קרפמן"]},
+  {"id": "ilan-komargodski", "name": "Ilan Komargodski", "role": "Researcher", "org": "Pearl Research Labs", "tags": ["crypto", "res"], "talks": [{"date": "2026-10-26", "title": "Proofs of useful work from matrix multiplication", "video": "Ai7elVVLTFM"}, {"date": "2026-10-26", "title": "Mid-Chain: the closing panel", "video": "mZ5zCGskUNU"}], "photo": true, "find": ["אילן קומרגודסקי"]},
+  {"id": "or-sattath", "name": "Prof. Or Sattath", "role": "Professor", "org": "Ben-Gurion University", "tags": ["crypto", "btc", "res"], "talks": [{"date": "2026-06-02", "title": "Quantum money and one-shot signatures", "video": "4Sd-sldTs4w"}, {"date": "2026-10-26", "title": "Mid-Chain: the closing panel", "video": "mZ5zCGskUNU"}], "photo": true, "find": ["אור סתת"]},
+  {"id": "julien-prat", "name": "Julien Prat", "role": "Professor", "org": "IP Paris, CREST", "tags": ["res", "eth"], "talks": [{"date": "2026-10-26", "title": "Reputation in delegated staking", "video": "5QH0bz42DCI"}, {"date": "2026-10-26", "title": "Mid-Chain: the closing panel", "video": "mZ5zCGskUNU"}], "photo": true},
+  {"id": "arik-galansky", "name": "Arik Galansky", "role": "CPO", "org": "Zama", "tags": ["crypto", "sec"], "logo": "zama", "talks": [{"date": "2025-09-17", "title": "Securing digital assets: EIP-7702 and MPC", "video": "0d9XYZXhmSQ", "then": "VP Technology, Fireblocks"}, {"date": "2026-12-03", "title": "FHE, ZK, MPC and TEEs: from keys to encrypted computation", "video": "PoheGGSAlsc"}], "photo": true, "find": ["אריק גלנסקי"]},
+  {"id": "mitchell-amador", "name": "Mitchell Amador", "role": "CEO", "org": "Immunefi", "tags": ["sec", "ai", "found"], "talks": [{"date": "2026-01-14", "title": "Bug bounties in Web3", "video": "j7IdANma2yA"}], "photo": true, "find": ["מיטשל אמדור"]},
+  {"id": "tal-zackon", "name": "Tal Zackon", "role": "Co-founder & CEO", "org": "TRES Finance (acquired by Fireblocks)", "tags": ["found"], "logo": "tres", "talks": [{"date": "2026-12-30", "title": "Exiting 2026: the exits panel", "video": "YQpQXEUN7A4"}], "photo": true, "find": ["טל זקון"]},
+  {"id": "amit-ben-kish", "name": "Amit Ben Kish", "role": "Co-founder & CTO", "org": "Quantum Art", "tags": ["found", "res"], "talks": [{"date": "2026-12-30", "title": "Exiting 2026: the raises panel", "video": "YQpQXEUN7A4"}], "photo": true, "find": ["עמית בן קיש"]},
+  {"id": "avishay-yanai", "name": "Avishay Yanai", "role": "Co-founder & CEO", "org": "Soda Labs", "tags": ["crypto", "sec", "found"], "logo": "soda", "talks": [{"date": "2026-08-05", "title": "ColdCard's failure: how Bitcoin seeds became guessable", "video": "bzDAmVXLRSU"}, {"date": "2026-12-30", "title": "Exiting 2026: the raises panel", "video": "YQpQXEUN7A4"}], "photo": true, "find": ["אבישי ינאי"]},
+  {"id": "michael-sutton", "name": "Michael Sutton", "role": "Core developer", "org": "Kaspa", "tags": ["btc", "res"], "logo": "kaspa", "talks": [{"date": "2025-11-17", "title": "vProgs: a sovereign yet composable zk architecture", "video": "JPD2vWgkxH8"}, {"date": "2026-10-26", "title": "DAG KNIGHT: consensus without assumptions on delay", "video": "Ze7nzuLFdL4"}], "photo": true, "find": ["מיכאל סאטון"]},
+  {"id": "dyma-budorin", "name": "Dyma Budorin", "role": "Founder & Executive Chairman", "org": "Hacken", "tags": ["sec", "found"], "logo": "hacken", "talks": [{"date": "2026-04-29", "title": "Web3 security: audits, exploits and prompt injection", "video": "CucXJ13s4Wg"}], "photo": true},
+  {"id": "shahar-shamai", "name": "Shahar Shamai", "role": "Co-founder & CTO", "org": "GK8", "tags": ["sec", "found"], "talks": [{"date": "2025-03-25", "title": "The Bybit hack"}], "find": ["שחר שמאי"]},
+  {"id": "meital-levy", "name": "Meital Levy, Ph.D.", "role": "Co-founder & CTO", "org": "Soda Labs", "tags": ["crypto"], "logo": "soda", "talks": [{"date": "2025-05-22", "title": "Protecting your data in Web3", "video": "88TGOGQ5Ysw"}], "find": ["מיטל לוי"]},
+  {"id": "tom-teman", "name": "Tom Teman", "role": "Program Manager", "org": "Ethereum Foundation", "tags": ["eth"], "logo": "ethereum", "talks": [{"date": "2025-12-24", "title": "The future of DeFi, RWA and entrepreneurship", "video": "SfZv4UzO8MQ"}], "photo": true, "find": ["תום תימן"]},
+  {"id": "alon-muroch", "name": "Alon Muroch", "role": "CEO", "org": "SSV Labs", "tags": ["eth"], "talks": [{"date": "2024-12-17", "title": "Scaling and extending Ethereum through based applications"}, {"date": "2025-06-19", "title": "Making Ethereum one chain again", "video": "t7DIf4KKVDc"}], "photo": true, "find": ["אלון מורוך"]},
+  {"id": "ameen-soleimani", "name": "Ameen Soleimani", "role": "CTO", "org": "0xbow", "tags": ["crypto", "eth"], "talks": [{"date": "2025-07-30", "title": "Privacy Pools: circuits and contracts, session one", "video": "EJ1802aLnuk"}, {"date": "2025-07-30", "title": "Privacy Pools: circuits and contracts, session two", "video": "jAf6NK4KQaY"}], "photo": true},
+  {"id": "tzlil-kovetz", "name": "Tzlil Kovetz", "role": "Partner", "org": "Vintage Investment Partners", "tags": ["found"], "talks": [{"date": "2026-12-30", "title": "Exiting 2026: the exits panel", "video": "YQpQXEUN7A4"}], "photo": true, "find": ["צליל קובץ"]},
+  {"id": "adi-levanon", "name": "Adi Levanon", "role": "Founder & Managing Partner", "org": "Selah Ventures", "tags": ["found"], "talks": [{"date": "2026-12-30", "title": "Exiting 2026: the raises panel", "video": "YQpQXEUN7A4"}], "photo": true, "find": ["עדי לבנון"]},
+  {"id": "tal-raz", "name": "Tal Raz", "role": "Co-CEO", "org": "Altshuler Shaham Financial Services", "tags": ["found"], "logo": "altshuler", "talks": [{"date": "2026-07-29", "title": "Currency Risk 101 for Founders & Builders", "video": "J3wv1dlCDMU"}], "photo": true, "find": ["טל רז"]},
+  {"id": "marko-jurina", "name": "Marko Jurina", "role": "CEO", "org": "Jumper", "tags": ["found"], "talks": [{"date": "2026-10-14", "title": "Are ICOs back?", "video": "fp9ex_GGXWI"}], "photo": true},
+  {"id": "gabriel-balko", "name": "Gabriel Balko", "role": "Co-founder & CTO", "org": "Kritt (acquired by A Security)", "tags": ["sec", "ai"], "logo": "kritt", "talks": [{"date": "2026-01-14", "title": "The $250K bug: when AI finds what humans can't", "video": "j7IdANma2yA", "then": "ControlZ"}, {"date": "2026-08-19", "title": "Open-Kritt: AI agents that find real bugs", "video": "kzF4DueCqeY", "then": "ControlZ"}], "photo": true, "find": ["גבריאל בלקו"]},
+  {"id": "lisa-akselrod", "name": "Lisa Akselrod", "role": "Co-founder & CEO", "org": "LSquare", "tags": ["ai", "crypto", "found"], "talks": [{"date": "2025-04-09", "title": "Introduction to Noir, a zero-knowledge language", "video": "ehtZOVeNhzE", "then": "DevRel, Aztec"}, {"date": "2026-11-18", "title": "Building products for AI agents", "video": "U5K3DSJPYY0"}], "photo": true, "find": ["ליסה אקסלרוד"]},
+  {"id": "johnny-time", "name": "Johnny Time", "role": "Founder & Lead Security Engineer", "org": "Ginger Security", "tags": ["sec"], "logo": "ginger", "talks": [{"date": "2025-04-09", "title": "Smart contracts, hacking and auditing: a first look", "video": "YIi68WwB_0s"}, {"date": "2026-11-04", "title": "The 2026 Binance hack, analyzed live", "video": "rFc_fibIKgk"}], "photo": true, "find": ["ג׳וני טיים"]},
+  {"id": "shai-wyborski", "name": "Dr. Shai (Deshe) Wyborski", "role": "", "org": "Lifted FawkesCoin co-developer", "tags": ["btc", "res"], "talks": [{"date": "2025-01-14", "title": "How can high parallelism save proof of work?"}, {"date": "2026-06-02", "title": "Q-Day for Bitcoin: what breaks, and how to migrate", "video": "eIHoHiY1gVw"}], "photo": true},
+  {"id": "yotam-gafni", "name": "Yotam Gafni", "role": "Researcher", "org": "Weizmann Institute", "tags": ["res"], "talks": [{"date": "2026-10-26", "title": "Robust governance rules", "video": "f1jHGGO9uKw"}], "photo": true, "find": ["יותם גפני"]},
+  {"id": "nimrod-talmon", "name": "Nimrod Talmon", "role": "Researcher", "org": "Ben-Gurion University", "tags": ["res"], "talks": [{"date": "2026-10-26", "title": "Voting and food security on a blockchain", "video": "G3OYyUZnr-g"}], "photo": true, "find": ["נמרוד תלמון"]},
+  {"id": "dror-goldberg", "name": "Dror Goldberg", "role": "Researcher", "org": "Open University", "tags": ["res"], "talks": [{"date": "2026-10-26", "title": "What monetary history teaches crypto", "video": "eheGIMcKSTw"}], "photo": true, "find": ["דרור גולדברג"]},
+  {"id": "roi-bar-zur", "name": "Roi Bar-Zur", "role": "Postdoc", "org": "Tel Aviv University", "tags": ["res", "eth"], "talks": [{"date": "2026-10-26", "title": "Elastic restaking networks", "video": "P15MAqVFG9s"}], "photo": true, "find": ["רועי בר צור"]},
+  {"id": "nir-chemaya", "name": "Dr. Nir Chemaya", "role": "Assistant Professor", "org": "Ben-Gurion University", "tags": ["res", "eth"], "talks": [{"date": "2026-05-13", "title": "Stopping sandwich attacks by design", "video": "MkS_Th3lHFE"}], "photo": true, "find": ["ניר שמעיה"]},
+  {"id": "mark-smargon", "name": "Mark Smargon", "role": "CEO", "org": "Fuse.io", "tags": ["eth", "found"], "talks": [{"date": "2024-09-02", "title": "Account abstraction: how to onboard a million users"}], "photo": true},
+  {"id": "yair-ziv", "name": "Yair Ziv", "role": "Group Manager, Web3 Security", "org": "Check Point", "tags": ["sec"], "logo": "checkpoint", "talks": [{"date": "2025-05-22", "title": "Web3 security at Check Point"}], "find": ["יאיר זיו"]},
+  {"id": "nagmoon", "name": "nagmoon", "role": "Starknet Apps Group Manager", "org": "StarkWare", "tags": ["eth", "build"], "logo": "starkware", "talks": [{"date": "2025-11-17", "title": "Smart Contracts in Practice", "video": "JPD2vWgkxH8"}]},
+  {"id": "alon-frydberg", "name": "Alon Frydberg", "role": "Software Engineer", "org": "StarkWare", "tags": ["crypto", "eth"], "logo": "starkware", "talks": [{"date": "2025-03-25", "title": "STWO, StarkWare's prover"}], "find": ["אלון פרידברג"]},
+  {"id": "tsahi-zidenberg", "name": "Tsahi Zidenberg", "role": "Distinguished Backend Engineer", "org": "Offchain Labs (Arbitrum)", "tags": ["eth", "build"], "logo": "arbitrum", "talks": [{"date": "2022-03-03", "title": ["Writing tests for beginners", "כתיבת בדיקות למתחילים"], "video": "6i2qvZ61BkM", "then": ["Weekly livestream", "שידור שבועי"]}, {"date": "2022-03-09", "title": ["Decentralized storage: IPFS vs Arweave", "אחסון מבוזר: IPFS מול Arweave"], "video": "mIAmMnLx7bA", "then": ["Weekly livestream", "שידור שבועי"]}, {"date": "2022-05-09", "title": ["Scaling with Arbitrum", "סקלביליות עם ארביטרום"], "video": "yUcNXZt9gRI"}, {"date": "2025-08-27", "title": "WASM in Arbitrum: proofs and Stylus", "video": "HgcqMZLGs2o", "then": "Tech Lead, Platform Team"}], "photo": true, "find": ["צחי זידנברג"]},
+  {"id": "coogan-brennan", "name": "Coogan Brennan", "role": "Tech Education & Developer Relations", "org": "Polygon", "tags": ["eth", "build"], "logo": "polygon", "talks": [{"date": "2025-09-03", "title": "Building with Polygon", "video": "fD2Rmd0axc0"}], "photo": true},
+  {"id": "shahbaz-alam", "name": "Mohammad Shahbaz Alam", "role": "Senior Developer Relations", "org": "MetaMask, Consensys", "tags": ["eth", "build"], "logo": "metamask", "talks": [{"date": "2025-10-15", "title": "Intro to Web3 development with MetaMask", "video": "V1D7AVxR-U0"}], "photo": true},
+  {"id": "aurora-poppyseed", "name": "Aurora Poppyseed", "role": "Developer Relations", "org": "Zama", "tags": ["crypto", "eth"], "logo": "zama", "talks": [{"date": "2026-03-11", "title": "Confidential transactions on Ethereum with FHE", "video": "oYtgjb6baq0"}], "photo": true},
+  {"id": "tanner-moore", "name": "Tanner Moore", "role": "Technical Account Manager", "org": "1inch", "tags": ["eth", "build"], "logo": "oneinch", "talks": [{"date": "2026-07-15", "title": "Aqua: liquidity that stays in your wallet", "video": "vrgwFfUDX5o"}], "photo": true},
+  {"id": "brandon-kase", "name": "Brandon Kase", "role": "Founding engineer", "org": "Mina, o1Labs", "tags": ["crypto", "build"], "logo": "mina", "talks": [{"date": "2022-06-22", "title": "Hello World with zkApps", "video": "5RzLm536Xyo"}], "photo": true},
+  {"id": "amir-yahalom", "name": "Amir Yahalom", "role": "Founding Engineer", "org": "SpaceComputer", "tags": ["build", "res"], "talks": [{"date": "2026-01-21", "title": "The Challenges of Building Blockchain Consensus in Space", "video": "krXXwbJxCXw"}], "photo": true, "find": ["אמיר יהלום"]},
+  {"id": "alex-bowman", "name": "Alex Bowman", "role": "Co-founder & CEO", "org": "Voyager", "tags": ["ai", "found"], "talks": [{"date": "2026-07-08", "title": "Production AI agents with Perplexity and Google Cloud", "video": "WwKzyE4Gt90"}], "photo": true},
+  {"id": "kevin-jones", "name": "Kevin Jones", "role": "Founder of 1Claw, DevRel at Edge & Node", "org": "1Claw, Edge & Node", "tags": ["ai", "sec"], "talks": [{"date": "2026-06-17", "title": "Keep your keys away from your AI agent", "video": "eK5uEkWTIUs"}], "photo": true},
+  {"id": "leon-prouger", "name": "Leon Prouger", "role": "CTO", "org": "Ensemble Codes", "tags": ["ai", "eth"], "talks": [{"date": "2023-03-21", "title": "Account abstraction in Ethereum", "video": "FW8VVIT1pHI", "then": "CTO, Fuse"}, {"date": "2024-12-17", "title": "Agent x Crypto: do AI agents dream of Bitcoin?"}, {"date": "2025-06-16", "title": "Workshop: build an AI agent", "video": "MNuuxPRIGWI"}, {"date": "2025-10-22", "title": "Trustless agents on Ethereum", "video": "nA6RABrtERk"}], "photo": true, "find": ["לאון פרוגר"]},
+  {"id": "stephen-ajayi", "name": "Stephen Ajayi", "role": "DApp Technical Lead", "org": "Hacken", "tags": ["sec"], "logo": "hacken", "talks": [{"date": "2026-04-29", "title": "Prompt Injection Meets DeFi: a workshop", "video": "CucXJ13s4Wg"}]},
+  {"id": "dan-danay", "name": "Dan Danay", "role": "Co-Founder & CEO", "org": "Verdict Machine", "tags": ["sec", "found"], "talks": [{"date": "2026-11-04", "title": "The 2026 Binance hack, analyzed live", "video": "rFc_fibIKgk"}], "photo": true, "find": ["דן דנאי"]},
+  {"id": "ofir-eliasi", "name": "Ofir Eliasi", "role": "", "org": "Blockchain & DeFi expert", "tags": ["found", "sec"], "talks": [{"date": "2025-09-10", "title": ["Our September meetup", "המיטאפ של ספטמבר"], "video": "eYtdX0UTsog", "then": "Chief Blockchain Officer, Kerberus"}, {"date": "2026-07-29", "title": "Hedging in Practice: Build It Yourself", "video": "J3wv1dlCDMU"}], "photo": true, "find": ["אופיר אליאסי"]},
+  {"id": "brock-haugen", "name": "Brock Haugen", "role": "Founder & CEO", "org": "Indexing Co", "tags": ["build", "found"], "talks": [{"date": "2026-02-04", "title": "Better payments with better data", "video": "vx_ICTvZ1IY"}], "photo": true},
+  {"id": "slava-zhygulin", "name": "Slava Zhygulin", "role": "Co-founder & CTO", "org": "Stroom Network", "tags": ["btc", "crypto"], "talks": [{"date": "2025-07-16", "title": "Schnorr signatures in Web3 development", "video": "U3Ucj8HDraM"}], "photo": true},
+  {"id": "ben-kaufman", "name": "Ben Kaufman", "role": "Open Source Developer", "org": "Synonym", "tags": ["btc", "build"], "talks": [{"date": "2025-12-03", "title": "Bitcoin multisig and cross-chain tokens", "video": "MMHuC-z3w9g"}, {"date": "2026-09-23", "title": "Sparrow Wallet multisig workshop", "video": "Fi9_q-Sb-fU"}], "photo": true, "find": ["בן קאופמן"]},
+  {"id": "ben-weinberg", "name": "Ben Weinberg", "role": "Developer Advocate", "org": "Interop Labs (Axelar)", "tags": ["build", "eth"], "talks": [{"date": "2025-12-03", "title": "Bitcoin multisig and cross-chain tokens", "video": "MMHuC-z3w9g"}], "photo": true, "find": ["בן ויינברג"]},
+  {"id": "oren-zomer", "name": "Oren Zomer", "role": "Software developer", "org": "Bitcoin Embassy", "tags": ["btc"], "talks": [{"date": "2025-01-14", "title": "The Lightning Network: scaling Bitcoin", "video": "5SNxtc_yUms"}, {"date": "2026-03-11", "title": "RITREK: time-locked recovery for Bitcoin"}], "photo": true, "find": ["אורן זומר"]},
+  {"id": "dean-rubin", "name": "Dean Rubin", "role": "Co-founder & CTO", "org": "Othentic Labs", "tags": ["eth", "build"], "talks": [{"date": "2024-03", "title": ["Our March meetup", "המיטאפ של מרץ"]}, {"date": "2025-09-10", "title": ["Our September meetup", "המיטאפ של ספטמבר"], "video": "eYtdX0UTsog"}], "find": ["דין רובין"]},
+  {"id": "bonnie-lee-filker", "name": "Bonnie Lee Filker", "role": "Founder", "org": "Full Sail", "tags": ["found", "build"], "talks": [{"date": "2025-08-06", "title": "Why build on Sui?", "video": "XGYq2jlyHKg"}]},
+  {"id": "akshay-gupta", "name": "Akshay Gupta", "role": "Founder", "org": "Full Sail", "tags": ["found", "build"], "talks": [{"date": "2025-08-06", "title": "Why build on Sui?", "video": "XGYq2jlyHKg"}]},
+  {"id": "snir-levi", "name": "Snir Levi", "role": "Founder & CEO", "org": "Nominis", "tags": ["sec", "found"], "talks": [{"date": "2024-11-18", "title": "Building a secure Web3 application: balancing innovation and compliance"}], "photo": true, "find": ["שניר לוי"]},
+  {"id": "adi-milstein", "name": "Adi Milstein", "role": "Blockchain Engineer", "org": "Othentic Labs", "tags": ["build"], "talks": [{"date": "2024-11-18", "title": "Let's build a decentralized stablecoin in 45 minutes"}], "photo": true, "find": ["עדי מילשטיין"]},
+  {"id": "henry-hazan", "name": "Henry Hazan", "role": "", "org": "Blockchain architect & entrepreneur", "tags": ["sec", "build"], "talks": [{"date": "2024-09-02", "title": "Internal mechanism of formal verification"}], "photo": true, "find": ["הנרי חזן"]},
+  {"id": "aviv-bar-el", "name": "Aviv Bar-El", "role": "Backend Engineer", "org": "Utila", "tags": ["btc"], "logo": "utila", "talks": [{"date": "2024-05-27", "title": "Understanding Bitcoin Script", "video": "BWzbwgaHJMA"}], "photo": true, "find": ["אביב בראל"]},
+  {"id": "yogev-lidor", "name": "Yogev Lidor", "role": "", "org": "Blockchain developer", "tags": ["build", "eth"], "talks": [{"date": "2025-06-23", "title": "Balancing fairness on-chain", "video": "jaOiJ219xO8"}], "photo": true, "find": ["יוגב לידור"]},
+  {"id": "yotam-bar-on", "name": "Yotam Bar-On", "role": "", "org": "Blockchain researcher & advisor", "tags": ["build"], "talks": [{"date": "2024-03", "title": ["Our March meetup", "המיטאפ של מרץ"]}], "photo": true, "find": ["יותם בר און"]},
+  {"id": "yan-mayatskiy", "name": "Yan Mayatskiy", "role": "Engineer", "org": "Timewave, Ark Protocol", "tags": ["build"], "talks": [{"date": "2024-03", "title": ["Our March meetup", "המיטאפ של מרץ"]}, {"date": "2024-06", "title": ["Our June meetup", "המיטאפ של יוני"]}], "photo": true},
+  {"id": "ram-veigman", "name": "Ram Veigman", "role": "Blockchain developer", "org": "Othentic", "tags": ["build", "eth"], "talks": [{"date": "2024-06", "title": ["Our June meetup", "המיטאפ של יוני"]}], "photo": true},
+  {"id": "jacob-avidar", "name": "Jacob Avidar", "role": "", "org": "Lava Network", "tags": ["build"], "logo": "lava", "talks": [{"date": "2023-04-19", "title": "Your first Cosmos chain", "video": "FavmEOTrtYA"}]},
+  {"id": "ariel-tempelhof", "name": "Ariel Tempelhof", "role": "", "org": "SphereX", "tags": ["sec"], "talks": [{"date": "2023-04-19", "title": "Stopping reentrancy hacks", "video": "FavmEOTrtYA"}]},
+  {"id": "yura-sherman", "name": "Yura Sherman", "role": "", "org": "Certora", "tags": ["sec"], "logo": "certora", "talks": [{"date": "2022-07-18", "title": ["Tokenomics and smart contract exploits", "טוקנומיקס, ופריצות לחוזים חכמים"], "video": "ILf20dYj21E"}]},
+  {"id": "yehoshua-zlotogorsky", "name": "Yehoshua Zlotogorsky", "role": "", "org": "OWN Protocol", "tags": ["found", "eth"], "talks": [{"date": "2022-07-18", "title": ["Tokenomics and smart contract exploits", "טוקנומיקס, ופריצות לחוזים חכמים"], "video": "ILf20dYj21E"}]},
+  {"id": "ariel-elperin", "name": "Ariel Elperin", "role": "", "org": "Starknet and Cairo", "tags": ["build", "eth"], "talks": [{"date": "2022-09-11", "title": ["All about Starknet and Cairo", "הכול על Starknet ו־Cairo"], "video": "wEvEvmK7nyg"}]},
+  {"id": "amir-hagafny", "name": "Amir Hagafny", "role": "", "org": "Weekly livestream", "tags": ["build"], "talks": [{"date": "2022-04-14", "title": ["How to start building in Web3", "איך מתחילים לפתח בווב 3"], "video": "SgfvQuNwp18"}], "find": ["אמיר הגפני"]},
+  {"id": "shahaf", "name": "Shahaf", "role": "", "org": "NFTrade", "tags": ["build"], "talks": [{"date": "2022-06-09", "title": ["Event indexing with The Graph", "איך עוקבים אחרי אירועים עם The Graph"], "video": "Yb5u36PJKwI"}], "find": ["שחף"]},
+  {"id": "avital-haitovich", "name": "Avital Haitovich", "role": "Partner", "org": "Gornitzky GNY", "tags": ["found"], "talks": [{"date": "2026-12-30", "title": "Exiting 2026: the raises panel", "video": "YQpQXEUN7A4", "then": ["Moderator", "הנחיה"]}], "photo": true, "find": ["אביטל חייטוביץ"]},
+  {"id": "boaz-bechar", "name": "Boaz Bechar", "role": "Open-source developer", "org": "papervault.xyz, summo.cash", "tags": ["btc", "sec", "build"], "talks": [{"date": "2026-05-27", "title": "PaperVault: self-custody on paper", "video": "Dgnu61GPZYU"}, {"date": "2026-08-05", "title": "ColdCard's failure: how Bitcoin seeds became guessable", "video": "bzDAmVXLRSU"}, {"date": "2026-09-23", "title": "Building summo.cash: a 2-of-3 multisig app in production", "video": "Fi9_q-Sb-fU"}, {"date": "2026-11-04", "title": "The 2026 Binance hack, analyzed live", "video": "rFc_fibIKgk"}], "photo": true, "find": ["בועז בכר"]},
+  {"id": "david-langellotti", "name": "David Langellotti", "role": "GTM Engineer", "org": "Web3 Devs Underground", "tags": ["found"], "talks": [{"date": "2026-10-14", "title": "Are ICOs back?", "video": "fp9ex_GGXWI"}], "photo": true, "find": ["דוד לנגלוטי"]},
+  {"id": "amit-shilo", "name": "Amit Shilo", "role": "Community Manager", "org": "Web3 Devs Underground", "tags": ["build"], "talks": [{"date": "2026-08-05", "title": "ColdCard's failure: how Bitcoin seeds became guessable", "video": "bzDAmVXLRSU"}], "photo": true, "find": ["עמית שילה"]},
+  {"id": "shauli-rejwan", "name": "Shauli Rejwan", "role": "Managing Partner", "org": "Masterkey VC", "tags": ["found"], "talks": [{"date": "2025-12-24", "title": "The future of DeFi, RWA and entrepreneurship", "video": "SfZv4UzO8MQ", "then": ["Moderator", "הנחיה"]}, {"date": "2026-08-05", "title": "ColdCard's failure: how Bitcoin seeds became guessable", "video": "bzDAmVXLRSU", "then": ["Host", "אירוח השיחה"]}, {"date": "2026-10-14", "title": "Are ICOs back?", "video": "fp9ex_GGXWI", "then": ["Panel", "פאנל"]}, {"date": "2026-10-25", "title": "Building through the shift", "video": "rSDv1cX47eE", "then": ["Moderator", "הנחיה"]}, {"date": "2026-10-26", "title": "Mid-Chain: the closing panel", "video": "mZ5zCGskUNU", "then": ["Moderator", "הנחיה"]}, {"date": "2026-11-04", "title": "The 2026 Binance hack, analyzed live", "video": "rFc_fibIKgk", "then": ["Moderator", "הנחיה"]}, {"date": "2026-12-30", "title": "Exiting 2026: the exits panel", "video": "YQpQXEUN7A4", "then": ["Moderator", "הנחיה"]}, {"date": "2026-12-03", "title": "FHE, ZK, MPC and TEEs: from keys to encrypted computation", "video": "PoheGGSAlsc", "then": ["Host", "אירוח השיחה"]}], "photo": true, "find": ["שאולי רג׳ואן שאולי"]},
+  {"id": "roy-osherove", "name": "Roy Osherove", "role": "Community co-founder", "org": "Web3 Devs Underground", "tags": ["build"], "talks": [{"date": "2022-03-03", "title": ["Writing tests for beginners", "כתיבת בדיקות למתחילים"], "video": "6i2qvZ61BkM"}, {"date": "2022-03-09", "title": ["Decentralized storage: IPFS vs Arweave", "אחסון מבוזר: IPFS מול Arweave"], "video": "mIAmMnLx7bA"}, {"date": "2022-04-14", "title": ["How to start building in Web3", "איך מתחילים לפתח בווב 3"], "video": "SgfvQuNwp18"}, {"date": "2022-05-09", "title": ["Meetup 1: getting started in Web3", "מיטאפ 1: איך מתחילים לפתח בווב 3"], "video": "IL8LhUVejZw"}, {"date": "2022-06-09", "title": ["Solidity with a Svelte front end", "Solidity עם ממשק ב־Svelte"], "video": "0mnBCWeBHog"}, {"date": "2023-03-21", "title": "Test-driven Solidity with Forge", "video": "_1mp6mcvCqA"}], "photo": true, "find": ["רועי אושרוב"]}
+ ],
+ "thanks": [
+  {"id": "roy-osherove", "name": "Roy Osherove", "role": ["Co-founder", "מצוות המייסדים"], "did": ["The first livestreams and meetups, and the hands-on code sessions that started it all in 2022.", "השידורים והמיטאפים הראשונים, וסדנאות הקוד שמהן הכול התחיל ב־2022."], "photo": true},
+  {"id": "shauli-rejwan", "name": "Shauli Rejwan", "role": ["Co-founder", "מצוות המייסדים"], "did": ["Community strategy, moderating the big panels, and the backing of Masterkey VC.", "האסטרטגיה של הקהילה, הנחיית הפאנלים הגדולים והגב של Masterkey VC."], "photo": true},
+  {"id": "amit-shilo", "name": "Amit Shilo", "role": ["Community lead", "ניהול הקהילה"], "did": ["Runs the community day to day: events, speakers, platforms and content.", "הקהילה ביום־יום: אירועים, דוברים, פלטפורמות ותוכן."], "photo": true},
+  {"id": "eden-luttenberg", "name": "Eden Luttenberg", "role": ["Business development", "פיתוח עסקי"], "did": ["Finding homes for our meetups, closing speakers, and keeping sales pitches off the stage.", "מציאת מקומות למיטאפים, סגירת דוברים, ושמירה על במה בלי פרסומות."], "photo": true},
+  {"id": "alon-ben-lavy", "name": "Alon Ben Lavy", "role": ["Technology", "טכנולוגיה"], "did": ["Preparing speakers, from topic to slides, and guarding the technical level of every talk.", "הכנת הדוברים, מהנושא ועד השקפים, ושמירה על הרמה הטכנית של כל הרצאה."], "photo": true},
+  {"id": "alon-kivity", "name": "Alon Kivity", "role": ["Marketing", "שיווק"], "did": ["Getting the word out: event announcements, recaps, and many of our banners over the years.", "להביא את הבשורה: הכרזות על אירועים, סיכומים, והרבה מהבאנרים שלנו לאורך השנים."], "photo": true},
+  {"id": "ariel-wagowsky", "name": "Ariel Wagowsky", "role": ["Growth", "צמיחה"], "did": ["Bringing new members in and taking the community to more channels.", "הבאת חברים וחברות חדשים לקהילה והרחבה לעוד ערוצים."], "photo": true},
+  {"id": "david-langellotti", "name": "David Langellotti", "role": ["Content", "תוכן"], "did": ["Posts, event recaps, and turning talks into videos on our YouTube channel.", "פוסטים, סיכומי אירועים, והפיכת הרצאות לסרטונים בערוץ היוטיוב שלנו."], "photo": true},
+  {"id": "boaz-bechar", "name": "Boaz Bechar", "role": ["Partnerships", "שותפויות"], "did": ["Connecting us with other communities and hosts, and sharing hard-won Bitcoin know-how on stage.", "חיבור לקהילות ולמארחים נוספים, ושיתוף ידע על ביטקוין מעל הבמה."], "photo": true},
+  {"id": "daria-nik", "name": "Daria Nik", "role": ["Design", "עיצוב"], "did": ["The look of the community: banners, visuals and this website.", "המראה של הקהילה: הבאנרים, הוויז׳ואלים והאתר הזה."], "photo": true},
+  {"id": "dean-shaked", "name": "Dean Shaked", "role": ["Developer relations", "קשרי מפתחים"], "did": ["Connecting the community with the people who build, and opening the door to newcomers.", "חיבור הקהילה לאנשים שבונים, והקריפטופדיה של WebShalom, שמסבירה את עולם ה־Web3 בעברית."], "link_he": ["https://webshalom.com/he/glossary", "לקריפטופדיה"]},
+  {"id": "jeremy-musighi", "name": "Jeremy Musighi", "role": ["Business development, US", "פיתוח עסקי בארה״ב"], "did": ["Opening doors for the community in the United States.", "פתיחת דלתות לקהילה בארצות הברית."], "photo": true}
+ ],
+ "companies": [
+  {"id":"home","title":["Our home and our backer", "הבית שלנו ומי שמאחורינו"],"items":[
+    {"name": "Masterkey VC", "logo": "masterkey", "note": ["Powers the community", "הכוח שמאחורי הקהילה"]},
+    {"name": "Startup Nation Central", "logo": "snc", "note": ["Our home in Tel Aviv", "הבית שלנו בתל אביב"]}
+ ]},
+  {"id":"hosts","title":["They opened their doors to our meetups", "פתחו לנו את הדלת למיטאפים"],"items":[
+    {"name": "Gornitzky GNY", "logo": "gny", "note": "2024, 2025"},
+    {"name": "Check Point", "logo": "checkpoint", "note": "2025, 2026"},
+    {"name": "StarkWare", "logo": "starkware", "note": "2022"},
+    {"name": "Tel Aviv Stock Exchange", "note": "2022"},
+    {"name": "GDG Haifa", "note": "2022"},
+    {"name": "Intel Ignite", "note": "2023"},
+    {"name": "Bitcoin Embassy", "note": "2024"},
+    {"name": "Arnon, Tadmor-Levy", "note": "2024"},
+    {"name": "Herzog Fox & Neeman", "note": "2024"},
+    {"name": "COTI", "note": "2025"},
+    {"name": "FISCHER (FBC & Co.)", "note": "2025"},
+    {"name": "SQream", "note": "2025"},
+    {"name": "Mindspace", "note": "2025"},
+    {"name": "Cato Networks", "note": "2026"},
+    {"name": "Ben-Gurion University", "note": "2026"}
+ ]},
+  {"id":"partners","title":["Partners and sponsors", "שותפים וספונסרים"],"items":[
+    {"name": "Altshuler Shaham Financial Services", "logo": "altshuler", "note": "2026"},
+    {"name": "Gornitzky GNY", "logo": "gny", "note": "2026"},
+    {"name": "Soda Labs", "logo": "soda", "note": ["Community partner", "שותפת קהילה"]},
+    {"name": "StarkWare", "logo": "starkware", "note": "2025"},
+    {"name": "3MI Labs", "note": ["Mid-Chain 2026", "כנס Mid-Chain 2026"]},
+    {"name": "Eureka", "note": "2025"},
+    {"name": "MAMRAM Alumni Association", "note": ["Co-organized meetups, 2026", "מיטאפים משותפים, 2026"]},
+    {"name": "Blockchain & Digital Finance Lab, BGU", "note": "2026"},
+    {"name": "NFTrade", "note": "2022"}
+ ]},
+  {"id":"media","title":["Media and community partners", "שותפי מדיה וקהילות"],"items":[
+    {"name": "CryptoJungle"},
+    {"name": "Blockchain B7"},
+    {"name": "CryptoMondays"},
+    {"name": "Qubit IL"},
+    {"name": "Maakaf"},
+    {"name": "The Israeli Crypto Forum"},
+    {"name": "Fintech Week Tel Aviv"}
+ ]},
+  {"id":"speakers","title":["Where our speakers build, research and invest", "איפה הדוברים שלנו בונים, חוקרים ומשקיעים"],"items":[
+    {"name": "StarkWare", "logo": "starkware", "who": ["eli-ben-sasson", "noam-nisan", "nagmoon", "alon-frydberg"]},
+    {"name": "Coinbase", "logo": "coinbase", "who": ["yehuda-lindell"]},
+    {"name": "Arbitrum, Offchain Labs", "logo": "arbitrum", "who": ["steven-goldfeder", "tsahi-zidenberg"]},
+    {"name": "Kaspa", "logo": "kaspa", "who": ["yonatan-sompolinsky", "michael-sutton"]},
+    {"name": "Fireblocks", "logo": "fireblocks", "who": ["arik-galansky", "tal-zackon"]},
+    {"name": "Zama", "logo": "zama", "who": ["arik-galansky", "aurora-poppyseed"]},
+    {"name": "Rapyd", "logo": "rapyd", "who": ["arkady-karpman"]},
+    {"name": "Ethereum Foundation", "logo": "ethereum", "who": ["tom-teman"]},
+    {"name": "Check Point", "logo": "checkpoint", "who": ["yair-ziv"]},
+    {"name": "MetaMask, Consensys", "logo": "metamask", "who": ["shahbaz-alam"]},
+    {"name": "Polygon", "logo": "polygon", "who": ["coogan-brennan"]},
+    {"name": "1inch", "logo": "oneinch", "who": ["tanner-moore"]},
+    {"name": "Hacken", "logo": "hacken", "who": ["dyma-budorin", "stephen-ajayi"]},
+    {"name": "TRES Finance", "logo": "tres", "who": ["tal-zackon"]},
+    {"name": "Aztec", "logo": "aztec", "who": ["lisa-akselrod"]},
+    {"name": "Mina", "logo": "mina", "who": ["brandon-kase"]},
+    {"name": "o1Labs", "logo": "o1labs", "who": ["brandon-kase"]},
+    {"name": "Certora", "logo": "certora", "who": ["yura-sherman"]},
+    {"name": "Utila", "logo": "utila", "who": ["aviv-bar-el"]},
+    {"name": "Lava Network", "logo": "lava", "who": ["jacob-avidar"]},
+    {"name": "Soda Labs", "logo": "soda", "who": ["avishay-yanai", "meital-levy"]},
+    {"name": "Kritt", "logo": "kritt", "who": ["gabriel-balko"]},
+    {"name": "Ginger Security", "logo": "ginger", "who": ["johnny-time"]},
+    {"name": "Altshuler Shaham", "logo": "altshuler", "who": ["tal-raz"]},
+    {"name": "Gornitzky GNY", "logo": "gny", "who": ["avital-haitovich"]},
+    {"name": "Masterkey VC", "logo": "masterkey", "who": ["shauli-rejwan"]},
+    {"name": "Hypernative", "logo": "hypernative"},
+    {"name": "Hyperliquid", "logo": "hyperliquid"},
+    {"name": "Dynamic", "logo": "dynamic"},
+    {"name": "DatA-IL", "logo": "datail"},
+    {"name": "Aptos", "who": ["benny-pinkas"]},
+    {"name": "Kraken", "who": ["adam-levi"]},
+    {"name": "Backed", "who": ["adam-levi"]},
+    {"name": "Immunefi", "who": ["mitchell-amador"]},
+    {"name": "GK8", "who": ["shahar-shamai"]},
+    {"name": "SSV Labs", "who": ["alon-muroch"]},
+    {"name": "0xbow", "who": ["ameen-soleimani"]},
+    {"name": "Quantum Art", "who": ["amit-ben-kish"]},
+    {"name": "Vintage Investment Partners", "who": ["tzlil-kovetz"]},
+    {"name": "Selah Ventures", "who": ["adi-levanon"]},
+    {"name": "Pearl Research Labs", "who": ["rafael-pass", "ilan-komargodski"]},
+    {"name": "Cadabra Systems", "who": ["ittay-eyal"]},
+    {"name": "Jumper", "who": ["marko-jurina"]},
+    {"name": "LSquare", "who": ["lisa-akselrod"]},
+    {"name": "SpaceComputer", "who": ["amir-yahalom"]},
+    {"name": "Voyager", "who": ["alex-bowman"]},
+    {"name": "1Claw", "who": ["kevin-jones"]},
+    {"name": "Edge & Node", "who": ["kevin-jones"]},
+    {"name": "Fuse", "who": ["mark-smargon", "leon-prouger"]},
+    {"name": "Ensemble Codes", "who": ["leon-prouger"]},
+    {"name": "Verdict Machine", "who": ["dan-danay"]},
+    {"name": "Kerberus", "who": ["ofir-eliasi"]},
+    {"name": "Indexing Co", "who": ["brock-haugen"]},
+    {"name": "Stroom Network", "who": ["slava-zhygulin"]},
+    {"name": "Synonym", "who": ["ben-kaufman"]},
+    {"name": "Interop Labs, Axelar", "who": ["ben-weinberg"]},
+    {"name": "Bitcoin Embassy", "who": ["oren-zomer"]},
+    {"name": "Othentic Labs", "who": ["dean-rubin", "adi-milstein", "ram-veigman"]},
+    {"name": "Full Sail", "who": ["bonnie-lee-filker", "akshay-gupta"]},
+    {"name": "Nominis", "who": ["snir-levi"]},
+    {"name": "PaperVault", "who": ["boaz-bechar"]},
+    {"name": "SphereX", "who": ["ariel-tempelhof"]},
+    {"name": "OWN Protocol", "who": ["yehoshua-zlotogorsky"]},
+    {"name": "NFTrade", "who": ["shahaf"]},
+    {"name": "Timewave, Ark Protocol", "who": ["yan-mayatskiy"]}
+ ]},
+  {"id":"uni","title":["Universities on our stage", "האוניברסיטאות על הבמה שלנו"],"items":[
+    {"name": "Hebrew University", "who": ["aviv-zohar", "noam-nisan"]},
+    {"name": "Technion", "who": ["ittay-eyal", "rafael-pass"]},
+    {"name": "Ben-Gurion University", "who": ["or-sattath", "nir-chemaya", "nimrod-talmon"]},
+    {"name": "Bar-Ilan University", "who": ["benny-pinkas"]},
+    {"name": "Tel Aviv University", "who": ["roi-bar-zur", "rafael-pass"]},
+    {"name": "Weizmann Institute", "who": ["yotam-gafni"]},
+    {"name": "Open University", "who": ["dror-goldberg"]},
+    {"name": "Cornell Tech", "who": ["rafael-pass"]},
+    {"name": "Harvard", "who": ["yonatan-sompolinsky"]},
+    {"name": "IP Paris, CREST", "who": ["julien-prat"]}
+ ]}
+ ]
+}
