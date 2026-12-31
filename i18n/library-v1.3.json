@@ -1,0 +1,1015 @@
+{
+ "version": "1.3",
+ "ui": {
+  "title": [
+   "Content Library: Web3, cryptography, quantum and fintech talks | Web3 Devs Underground",
+   "מילון התוכן: הרצאות על Web3, קריפטוגרפיה, קוונטים ופינטק | Web3 Devs Underground"
+  ],
+  "desc": [
+   "79 full talks from Israel’s Web3 developer community, sorted by topic: AI agents, security, quantum, cryptography, founders, blockchain and fintech. Free to watch.",
+   "79 הרצאות מלאות של קהילת מפתחי ה־Web3 בישראל, מסודרות לפי נושא: סוכני AI, אבטחה, קוונטים, קריפטוגרפיה, יזמות, בלוקצ׳יין ופינטק. צפייה ללא עלות."
+  ],
+  "h1": [
+   "Our Content Library",
+   "מילון התוכן שלנו"
+  ],
+  "sub": [
+   "79 talks from our stage, sorted by topic and free to watch. Pick a subject, or search for a speaker.",
+   "79 הרצאות מהבמה שלנו, מסודרות לפי נושא וחופשיות לצפייה. בחרו נושא, או חפשו דובר או דוברת."
+  ],
+  "ph": [
+   "Search a topic, a speaker or a company",
+   "חיפוש לפי נושא, שם או חברה"
+  ],
+  "topics": [
+   "Topics",
+   "נושאים"
+  ],
+  "none": [
+   "Nothing here yet. Try another word, or come and give that talk yourself.",
+   "עוד אין לנו הרצאה כזו. נסו מילה אחרת, או בואו להעביר אותה אצלנו."
+  ],
+  "more": [
+   "Show all",
+   "להציג הכול"
+  ],
+  "cr_h": [
+   "",
+   "נתקלתם במושג לא מוכר?"
+  ],
+  "cr_p": [
+   "",
+   "הקריפטופדיה של WebShalom מסבירה את המושגים של עולם ה־Web3 אחד אחד, בעברית ובאנגלית. תודה ענקית וקרדיט ל<a href=\"https://www.linkedin.com/in/dean-shaked-a511861a3/\" target=\"_blank\" rel=\"noopener noreferrer\">דין שקד</a>, שבנה אותה."
+  ],
+  "cr_btn": [
+   "",
+   "לקריפטופדיה"
+  ],
+  "cr_url": [
+   "",
+   "https://webshalom.com/he/glossary"
+  ]
+ },
+ "series": [
+  {
+   "id": "start",
+   "name": [
+    "Start Here: Our Top Talks",
+    "להתחיל כאן: ההרצאות המובילות שלנו"
+   ],
+   "chip": [
+    "Start here",
+    "להתחיל כאן"
+   ],
+   "text": [
+    "Talks we’re proud of, with people who shape this field. New to the community? Pull up a chair and start with any of them.",
+    "הרצאות שאנחנו גאים בהן, עם אנשים שמעצבים את התחום. חדשים בקהילה? תרגישו בבית ותתחילו מכל אחת מהן."
+   ],
+   "videos": [
+    "G4_n7HP3Ky0",
+    "w04ov7LG8ls",
+    "UOOOwTs5woQ",
+    "rSDv1cX47eE",
+    "YQpQXEUN7A4",
+    "NZkeAPeLl0A",
+    "j7IdANma2yA",
+    "kzF4DueCqeY",
+    "JPD2vWgkxH8"
+   ]
+  },
+  {
+   "id": "ai",
+   "name": [
+    "AI Agents: Build Them, Break Them, Secure Them",
+    "סוכני AI: לבנות, לשבור ולאבטח"
+   ],
+   "chip": [
+    "AI agents",
+    "סוכני AI"
+   ],
+   "text": [
+    "What happens when software can hold keys and spend money? Builders and security researchers show how agents work, how they get tricked and what keeps them safe.",
+    "מה קורה כשתוכנה מחזיקה מפתחות ומוציאה כסף? מפתחים וחוקרי אבטחה מראים איך סוכנים עובדים, איך מרמים אותם ומה שומר עליהם."
+   ],
+   "videos": [
+    "j7IdANma2yA",
+    "CucXJ13s4Wg",
+    "nA6RABrtERk",
+    "U5K3DSJPYY0",
+    "eK5uEkWTIUs",
+    "WwKzyE4Gt90",
+    "MNuuxPRIGWI",
+    "kzF4DueCqeY"
+   ]
+  },
+  {
+   "id": "security",
+   "name": [
+    "Hacks, Wallets & Keys",
+    "פריצות, ארנקים ומפתחות"
+   ],
+   "chip": [
+    "Security",
+    "אבטחה"
+   ],
+   "text": [
+    "How do billions disappear, and how do you keep your own keys safe? The people who trace hacks, audit contracts and build wallets take you through it.",
+    "איך נעלמים מיליארדים, ואיך שומרים על המפתחות שלכם? האנשים שעוקבים אחרי פריצות, בודקים חוזים ובונים ארנקים מסבירים צעד אחר צעד."
+   ],
+   "videos": [
+    "G4_n7HP3Ky0",
+    "0d9XYZXhmSQ",
+    "88TGOGQ5Ysw",
+    "Fi9_q-Sb-fU",
+    "MMHuC-z3w9g",
+    "bzDAmVXLRSU",
+    "Dgnu61GPZYU",
+    "-Gyy0LMPZFQ",
+    "FavmEOTrtYA",
+    "YIi68WwB_0s",
+    "rFc_fibIKgk"
+   ]
+  },
+  {
+   "id": "quantum",
+   "name": [
+    "Quantum & Deep Tech",
+    "קוונטים ודיפ־טק"
+   ],
+   "chip": [
+    "Quantum",
+    "קוונטים"
+   ],
+   "text": [
+    "Quantum money, Bitcoin after Q-Day and a blockchain in orbit: what is real today, and what is still far away. No physics degree needed.",
+    "כסף קוונטי, ביטקוין אחרי Q-Day ובלוקצ׳יין במסלול סביב כדור הארץ: מה אמיתי כבר היום ומה עוד רחוק. לא צריך תואר בפיזיקה."
+   ],
+   "videos": [
+    "NZkeAPeLl0A",
+    "4Sd-sldTs4w",
+    "eIHoHiY1gVw",
+    "krXXwbJxCXw",
+    "KEsmxB2-0JY"
+   ]
+  },
+  {
+   "id": "crypto",
+   "name": [
+    "Cryptography & Privacy: ZK, FHE, MPC",
+    "קריפטוגרפיה ופרטיות: ZK, FHE ו־MPC"
+   ],
+   "chip": [
+    "Cryptography",
+    "קריפטוגרפיה"
+   ],
+   "text": [
+    "The math that lets you prove, compute and sign without giving your secrets away, from the people who write the libraries.",
+    "המתמטיקה שמאפשרת להוכיח, לחשב ולחתום בלי לחשוף סודות, מהאנשים שכותבים את הספריות."
+   ],
+   "videos": [
+    "G4_n7HP3Ky0",
+    "w04ov7LG8ls",
+    "PoheGGSAlsc",
+    "oYtgjb6baq0",
+    "EJ1802aLnuk",
+    "jAf6NK4KQaY",
+    "ehtZOVeNhzE",
+    "U3Ucj8HDraM",
+    "5RzLm536Xyo"
+   ]
+  },
+  {
+   "id": "founders",
+   "name": [
+    "Founders on Stage: Exits, Raises & Runway",
+    "יזמים על הבמה: אקזיטים, גיוסים ומה שביניהם"
+   ],
+   "chip": [
+    "Founders",
+    "יזמים"
+   ],
+   "text": [
+    "What do founders say once the headline is over? Honest conversations about getting acquired, raising money and staying alive in between.",
+    "מה יזמים מספרים אחרי שהכותרות נגמרות? שיחות כנות על מכירת חברה, על גיוס כסף ועל איך שורדים בדרך."
+   ],
+   "videos": [
+    "rSDv1cX47eE",
+    "YQpQXEUN7A4",
+    "PoheGGSAlsc",
+    "fp9ex_GGXWI",
+    "O6x-MKlsuc4",
+    "U5K3DSJPYY0",
+    "J3wv1dlCDMU"
+   ]
+  },
+  {
+   "id": "build",
+   "name": [
+    "Builders: Ethereum, Bitcoin, L2s & Beyond",
+    "בילדרים: Ethereum, Bitcoin, L2 ועוד"
+   ],
+   "chip": [
+    "Builders",
+    "בילדרים"
+   ],
+   "text": [
+    "Hands-on sessions for developers: smart contracts, account abstraction, testing, Lightning and the chains worth knowing.",
+    "מפגשים מעשיים למפתחים: חוזים חכמים, Account Abstraction, בדיקות, Lightning והרשתות שכדאי להכיר."
+   ],
+   "videos": [
+    "fD2Rmd0axc0",
+    "V1D7AVxR-U0",
+    "HgcqMZLGs2o",
+    "t7DIf4KKVDc",
+    "BWzbwgaHJMA",
+    "FW8VVIT1pHI",
+    "XGYq2jlyHKg",
+    "_1mp6mcvCqA",
+    "5SNxtc_yUms",
+    "B4SFVkCUvaU",
+    "TVS6NyG6OCQ",
+    "JPD2vWgkxH8"
+   ]
+  },
+  {
+   "id": "fintech",
+   "name": [
+    "FinTech, DeFi & Markets",
+    "פינטק, DeFi ושווקים"
+   ],
+   "chip": [
+    "FinTech & DeFi",
+    "פינטק ו־DeFi"
+   ],
+   "text": [
+    "Where finance meets code: prediction markets, fair trading and better payments. Educational only, never investment advice.",
+    "המקום שבו פיננסים פוגשים קוד: שוקי חיזוי, מסחר הוגן ותשלומים טובים יותר. ללימוד בלבד, לא ייעוץ השקעות."
+   ],
+   "videos": [
+    "vrgwFfUDX5o",
+    "MkS_Th3lHFE",
+    "vx_ICTvZ1IY",
+    "jaOiJ219xO8",
+    "TNIBdxYGmZM"
+   ]
+  },
+  {
+   "id": "midchain",
+   "name": [
+    "Academic Talks in the Field (Mid-Chain Conference)",
+    "הרצאות אקדמיות בתחום (Mid-Chain conference)"
+   ],
+   "chip": [
+    "Academic talks (Mid-Chain conference)",
+    "הרצאות אקדמיות בתחום (Mid-Chain conference)"
+   ],
+   "text": [
+    "A full day of blockchain research at Ben-Gurion University, 2026. Each talk is a separate video, so you can go straight to the one you need.",
+    "יום שלם של מחקר בלוקצ׳יין באוניברסיטת בן־גוריון, 2026. כל הרצאה היא סרטון נפרד, כך שאפשר לקפוץ ישר לזו שמעניינת אתכם."
+   ],
+   "videos": [
+    "UOOOwTs5woQ",
+    "hVdjaEgDZuc",
+    "8HRvWRVv2jI",
+    "5QH0bz42DCI",
+    "Ai7elVVLTFM",
+    "Ze7nzuLFdL4",
+    "f1jHGGO9uKw",
+    "P15MAqVFG9s",
+    "G3OYyUZnr-g",
+    "eheGIMcKSTw",
+    "mZ5zCGskUNU",
+    "bKYsOggDVS0",
+    "brCCRgMkISw"
+   ]
+  },
+  {
+   "id": "hebrew",
+   "name": [
+    "Talks in Hebrew",
+    "הרצאות בעברית"
+   ],
+   "chip": [
+    "In Hebrew",
+    "בעברית"
+   ],
+   "text": [
+    "From the first smart contract to scaling and quantum, all in Hebrew. There are no silly questions here.",
+    "מהחוזה החכם הראשון ועד סקלביליות וקוונטים. אין כאן שאלות טיפשיות, ותמיד יש מי שיעזור."
+   ],
+   "videos": [
+    "wEvEvmK7nyg",
+    "yUcNXZt9gRI",
+    "Yb5u36PJKwI",
+    "4K83TVe63GE",
+    "A0nVS85mRXI",
+    "6i2qvZ61BkM",
+    "mIAmMnLx7bA",
+    "Qqxgmk0pbSg",
+    "0mnBCWeBHog",
+    "IL8LhUVejZw",
+    "SgfvQuNwp18",
+    "ILf20dYj21E"
+   ]
+  }
+ ],
+ "talks": {
+  "G4_n7HP3Ky0": {
+   "title": "MPC wallets: inside Coinbase's open-source library",
+   "who": "Yehuda Lindell, Coinbase",
+   "len": "1:27:54",
+   "find": "threshold signing cb-mpc custody",
+   "logo": [
+    "coinbase"
+   ]
+  },
+  "w04ov7LG8ls": {
+   "title": "On-chain randomness, built with Aptos",
+   "who": "Prof. Benny Pinkas, Aptos",
+   "len": "50:31",
+   "find": "cryptography move",
+   "cover": "Aptos"
+  },
+  "UOOOwTs5woQ": {
+   "title": "Opening the strategic Pandora box",
+   "who": "Yonatan Sompolinsky, Kaspa",
+   "len": "23:22",
+   "find": "consensus mid-chain mev dag",
+   "logo": [
+    "kaspa"
+   ]
+  },
+  "rSDv1cX47eE": {
+   "title": "Building through the shift",
+   "who": "Eli Ben-Sasson, StarkWare, and Arkady Karpman, Rapyd",
+   "len": "40:24",
+   "find": "founders fintech ai fireside",
+   "logo": [
+    "starkware",
+    "rapyd"
+   ]
+  },
+  "YQpQXEUN7A4": {
+   "title": "Exiting 2026: the year's exits and raises",
+   "who": "Adam Levi, Tal Zackon, Tzlil Kovetz, Arkady Karpman, Amit Ben Kish, Adi Levanon, Avishay Yanai",
+   "len": "2:21:23",
+   "find": "backed kraken tres fireblocks vintage rapyd quantum art selah soda labs acquisition fundraising",
+   "cover": "Exiting 2026"
+  },
+  "NZkeAPeLl0A": {
+   "title": "Quantum, privacy, space and the future of blockchains",
+   "who": "Tim Roughgarden, Dahlia Malkhi and Shlomi Dolev",
+   "len": "1:18:43",
+   "find": "cscml panel",
+   "cover": "Roughgarden, Malkhi & Dolev"
+  },
+  "j7IdANma2yA": {
+   "title": "The $250K bug that AI found",
+   "who": "Mitchell Amador, Immunefi, and Gabriel Balko, ControlZ",
+   "len": "1:32:30",
+   "find": "bug bounty security agents",
+   "cover": "Immunefi × ControlZ"
+  },
+  "kzF4DueCqeY": {
+   "title": "Open-Kritt: AI agents that find real bugs",
+   "who": "Gabriel Balko, ControlZ",
+   "len": "1:47:44",
+   "find": "security open source audit",
+   "logo": [
+    "kritt"
+   ]
+  },
+  "JPD2vWgkxH8": {
+   "title": "Starknet contracts and Kaspa vProgs",
+   "who": "nagmoon, StarkWare, and Michael Sutton, Kaspa",
+   "len": "1:54:28",
+   "find": "zk smart contracts cairo",
+   "logo": [
+    "starkware",
+    "kaspa"
+   ]
+  },
+  "CucXJ13s4Wg": {
+   "title": "Web3 security: audits, exploits and prompt injection",
+   "who": "Dyma Budorin, Hacken",
+   "len": "1:51:37",
+   "find": "ai agents auditing",
+   "logo": [
+    "hacken"
+   ]
+  },
+  "nA6RABrtERk": {
+   "title": "Trustless agents on Ethereum",
+   "who": "Leon Prouger, Ensemble",
+   "len": "1:40:33",
+   "find": "ai erc-8004",
+   "cover": "Trustless agents"
+  },
+  "U5K3DSJPYY0": {
+   "title": "Building products for AI agents",
+   "who": "Lisa Akselrod, LSquare",
+   "len": "1:04:18",
+   "find": "mcp founder fireside",
+   "cover": "Lisa Akselrod"
+  },
+  "eK5uEkWTIUs": {
+   "title": "Keep your keys away from your AI agent",
+   "who": "Kevin Jones, 1Claw",
+   "len": "2:10:11",
+   "find": "wallet base security",
+   "cover": "1Claw"
+  },
+  "WwKzyE4Gt90": {
+   "title": "Production AI agents with Perplexity and Google Cloud",
+   "who": "Alex Bowman, Voyager",
+   "len": "1:30:24",
+   "find": "postgres memory",
+   "cover": "Alex Bowman"
+  },
+  "MNuuxPRIGWI": {
+   "title": "Workshop: build an AI agent",
+   "who": "Lecture and hands-on session",
+   "len": "2:38:28",
+   "find": "beginner",
+   "cover": "Build an agent"
+  },
+  "0d9XYZXhmSQ": {
+   "title": "Securing digital assets: EIP-7702 and MPC",
+   "who": "Arik Galansky, Fireblocks",
+   "len": "1:21:29",
+   "find": "wallet custody account abstraction",
+   "logo": [
+    "fireblocks"
+   ]
+  },
+  "88TGOGQ5Ysw": {
+   "title": "Protecting your data in Web3",
+   "who": "Meital Levy, Ph.D.",
+   "len": "1:20:26",
+   "find": "privacy cryptography",
+   "cover": "Meital Levy"
+  },
+  "Fi9_q-Sb-fU": {
+   "title": "Multisig in practice: a Bitcoin workshop",
+   "who": "Ben Kaufman and Boaz Bechar",
+   "len": "2:22:01",
+   "find": "sparrow summo wallet self-custody",
+   "cover": "Multisig workshop"
+  },
+  "MMHuC-z3w9g": {
+   "title": "Bitcoin multisig and cross-chain tokens",
+   "who": "Ben Kaufman and Ben Weinberg",
+   "len": "2:14:02",
+   "find": "axelar sui miniscript",
+   "cover": "Kaufman & Weinberg"
+  },
+  "bzDAmVXLRSU": {
+   "title": "ColdCard's failure: how Bitcoin seeds became guessable",
+   "who": "Avishay Yanai and Boaz Bechar",
+   "len": "1:07:23",
+   "find": "rng entropy hardware wallet",
+   "cover": "The guessable seed"
+  },
+  "Dgnu61GPZYU": {
+   "title": "PaperVault: self-custody on paper",
+   "who": "Boaz Bechar",
+   "len": "37:34",
+   "find": "shamir aes backup keys",
+   "cover": "PaperVault"
+  },
+  "-Gyy0LMPZFQ": {
+   "title": "MPC wallets and smart contract upgradeability",
+   "who": "February 2023 meetup",
+   "len": "2:12:52",
+   "find": "solidity proxy",
+   "cover": "MPC wallets"
+  },
+  "FavmEOTrtYA": {
+   "title": "Your first Cosmos chain, and stopping reentrancy hacks",
+   "who": "Jacob Avidar and Ariel Tempelhof",
+   "len": "2:12:06",
+   "find": "lava smart contracts security",
+   "cover": "Cosmos SDK"
+  },
+  "YIi68WwB_0s": {
+   "title": "Smart contracts, hacking and auditing: a first look",
+   "who": "Johnny Time, Ginger Security",
+   "len": "53:21",
+   "find": "beginner security solidity",
+   "logo": [
+    "ginger"
+   ]
+  },
+  "rFc_fibIKgk": {
+   "title": "The 2026 Binance hack, analyzed live",
+   "who": "Ittay Eyal, Johnny Time, Dan Danay and Boaz Bechar",
+   "len": "1:19:31",
+   "find": "incident tracing exchange security",
+   "cover": "The Binance hack"
+  },
+  "4Sd-sldTs4w": {
+   "title": "Quantum money and one-shot signatures",
+   "who": "Prof. Or Sattath",
+   "len": "1:00:20",
+   "find": "bitcoin mining quantum",
+   "cover": "Or Sattath"
+  },
+  "eIHoHiY1gVw": {
+   "title": "Q-Day for Bitcoin: what breaks, and how to migrate",
+   "who": "Dr. Shai Wyborski",
+   "len": "1:08:10",
+   "find": "post-quantum signatures",
+   "cover": "Q-Day for Bitcoin"
+  },
+  "krXXwbJxCXw": {
+   "title": "Blockchain consensus in space",
+   "who": "Amir Yahalom, SpaceComputer",
+   "len": "1:18:33",
+   "find": "satellite orbit",
+   "cover": "SpaceComputer"
+  },
+  "KEsmxB2-0JY": {
+   "title": "Quantum money and Bitcoin after Q-Day: the full meetup",
+   "who": "Prof. Or Sattath and Dr. Shai Wyborski",
+   "len": "2:23:47",
+   "find": "post-quantum",
+   "cover": "Sattath & Wyborski"
+  },
+  "PoheGGSAlsc": {
+   "title": "FHE, ZK, MPC and TEEs: from keys to encrypted computation",
+   "who": "Arik Galansky",
+   "len": "2:00:16",
+   "find": "zama fireblocks fireside privacy",
+   "cover": "Arik Galansky"
+  },
+  "oYtgjb6baq0": {
+   "title": "Confidential transactions on Ethereum with FHE",
+   "who": "Aurora Poppyseed, Zama",
+   "len": "3:22:59",
+   "find": "privacy encryption",
+   "logo": [
+    "zama"
+   ]
+  },
+  "EJ1802aLnuk": {
+   "title": "Privacy Pools: circuits and contracts, session one",
+   "who": "Ameen Soleimani, 0xbow",
+   "len": "41:59",
+   "find": "zk ethereum",
+   "cover": "Privacy Pools"
+  },
+  "jAf6NK4KQaY": {
+   "title": "Privacy Pools: circuits and contracts, session two",
+   "who": "Ameen Soleimani, 0xbow",
+   "len": "1:06:49",
+   "find": "zk ethereum",
+   "cover": "Privacy Pools"
+  },
+  "ehtZOVeNhzE": {
+   "title": "Introduction to Noir, a zero-knowledge language",
+   "who": "Lisa Akselrod, Aztec",
+   "len": "31:05",
+   "find": "zk privacy",
+   "logo": [
+    "aztec"
+   ]
+  },
+  "U3Ucj8HDraM": {
+   "title": "Schnorr signatures in Web3 development",
+   "who": "Online session",
+   "len": "1:18:03",
+   "find": "taproot bip340 solidity",
+   "cover": "Schnorr signatures"
+  },
+  "5RzLm536Xyo": {
+   "title": "Hello World with zkApps",
+   "who": "Brandon Kase, Mina",
+   "len": "1:27:01",
+   "find": "zk zero knowledge beginner",
+   "logo": [
+    "mina"
+   ]
+  },
+  "fp9ex_GGXWI": {
+   "title": "Are ICOs back?",
+   "who": "Marko Jurina, David Langellotti and Shauli Rejwan",
+   "len": "1:12:14",
+   "find": "token sale jumper kyc",
+   "cover": "Are ICOs back?"
+  },
+  "O6x-MKlsuc4": {
+   "title": "The token sale playbook",
+   "who": "Marko Jurina, Jumper",
+   "len": "9:44",
+   "find": "ico legion",
+   "cover": "Marko Jurina"
+  },
+  "J3wv1dlCDMU": {
+   "title": "Protect your runway from currency swings",
+   "who": "Tal Raz, Altshuler Shaham, and Ofir Eliasi",
+   "len": "1:39:27",
+   "find": "hedging fx startup finance",
+   "cover": "Protect your runway"
+  },
+  "fD2Rmd0axc0": {
+   "title": "Building with Polygon",
+   "who": "Coogan Brennan, Polygon",
+   "len": "1:37:27",
+   "find": "ethereum l2",
+   "logo": [
+    "polygon"
+   ]
+  },
+  "V1D7AVxR-U0": {
+   "title": "Intro to Web3 development with MetaMask",
+   "who": "Mohammad Shahbaz Alam, MetaMask",
+   "len": "1:34:31",
+   "find": "wallet sdk smart accounts beginner",
+   "logo": [
+    "metamask"
+   ]
+  },
+  "HgcqMZLGs2o": {
+   "title": "WASM in Arbitrum: proofs and Stylus",
+   "who": "Tsahi Zidenberg, Offchain Labs",
+   "len": "2:12:47",
+   "find": "rollup l2 rust nitro",
+   "logo": [
+    "arbitrum"
+   ]
+  },
+  "t7DIf4KKVDc": {
+   "title": "Making Ethereum one chain again",
+   "who": "SSV Labs",
+   "len": "1:10:53",
+   "find": "based rollups composability",
+   "cover": "One Ethereum"
+  },
+  "BWzbwgaHJMA": {
+   "title": "Understanding Bitcoin Script",
+   "who": "Aviv Bar-El, Utila",
+   "len": "48:03",
+   "find": "bitcoin",
+   "logo": [
+    "utila"
+   ]
+  },
+  "FW8VVIT1pHI": {
+   "title": "Account abstraction in Ethereum",
+   "who": "Leon Prouger, Fuse",
+   "len": "29:06",
+   "find": "erc-4337 wallet",
+   "cover": "Leon Prouger"
+  },
+  "XGYq2jlyHKg": {
+   "title": "Why build on Sui?",
+   "who": "The founders of Full Sail",
+   "len": "1:46:16",
+   "find": "move defi",
+   "cover": "Why Sui?"
+  },
+  "_1mp6mcvCqA": {
+   "title": "Test-driven Solidity with Forge",
+   "who": "Roy Osherove",
+   "len": "46:49",
+   "find": "tdd foundry testing",
+   "cover": "Roy Osherove"
+  },
+  "5SNxtc_yUms": {
+   "title": "The Lightning Network: scaling Bitcoin",
+   "who": "Oren Zomer",
+   "len": "1:11:04",
+   "find": "bitcoin payments",
+   "cover": "Lightning"
+  },
+  "B4SFVkCUvaU": {
+   "title": "Test-driven contracts and account abstraction",
+   "who": "Roy Osherove and Leon Prouger",
+   "len": "2:00:20",
+   "find": "solidity testing",
+   "cover": "TDD + accounts"
+  },
+  "TVS6NyG6OCQ": {
+   "title": "Foundry, and building your own lending protocol",
+   "who": "January 2023 meetup",
+   "len": "2:20:12",
+   "find": "defi solidity",
+   "cover": "Foundry"
+  },
+  "vrgwFfUDX5o": {
+   "title": "Aqua: liquidity that stays in your wallet",
+   "who": "Tanner Moore, 1inch",
+   "len": "1:03:30",
+   "find": "amm defi",
+   "logo": [
+    "oneinch"
+   ]
+  },
+  "MkS_Th3lHFE": {
+   "title": "Stopping sandwich attacks by design",
+   "who": "Dr. Nir Chemaya",
+   "len": "1:53:33",
+   "find": "clvr mev amm defi",
+   "cover": "Nir Chemaya"
+  },
+  "vx_ICTvZ1IY": {
+   "title": "Better payments with better data",
+   "who": "Brock Hugen, Indexing Co",
+   "len": "2:04:56",
+   "find": "stablecoins indexing",
+   "cover": "Brock Hugen"
+  },
+  "jaOiJ219xO8": {
+   "title": "Balancing fairness on-chain",
+   "who": "Yogev Lidor",
+   "len": "1:06:25",
+   "find": "random selection stake",
+   "cover": "Yogev Lidor"
+  },
+  "TNIBdxYGmZM": {
+   "title": "Prediction markets: how they work and what the law says",
+   "who": "An evening of talks and a panel",
+   "len": "2:54:01",
+   "find": "polymarket kalshi regulation",
+   "cover": "Prediction markets"
+  },
+  "hVdjaEgDZuc": {
+   "title": "Aetherweave: robust peer discovery",
+   "who": "Aviv Zohar",
+   "len": "24:05",
+   "find": "sybil p2p network",
+   "cover": "Aviv Zohar"
+  },
+  "8HRvWRVv2jI": {
+   "title": "The economics of proof of useful work",
+   "who": "Rafael Pass",
+   "len": "25:16",
+   "find": "mining",
+   "cover": "Rafael Pass"
+  },
+  "5QH0bz42DCI": {
+   "title": "Reputation in delegated staking",
+   "who": "Julien Prat",
+   "len": "59:06",
+   "find": "staking economics",
+   "cover": "Julien Prat"
+  },
+  "Ai7elVVLTFM": {
+   "title": "Proofs of useful work from matrix multiplication",
+   "who": "Ilan Komargodski",
+   "len": "24:05",
+   "find": "mining ai",
+   "cover": "Ilan Komargodski"
+  },
+  "Ze7nzuLFdL4": {
+   "title": "DAG KNIGHT: consensus without assumptions on delay",
+   "who": "Michael Sutton, Kaspa",
+   "len": "24:45",
+   "find": "partial synchrony",
+   "logo": [
+    "kaspa"
+   ]
+  },
+  "f1jHGGO9uKw": {
+   "title": "Robust governance rules",
+   "who": "Yotam Gafni",
+   "len": "25:38",
+   "find": "dao voting",
+   "cover": "Yotam Gafni"
+  },
+  "P15MAqVFG9s": {
+   "title": "Elastic restaking networks",
+   "who": "Roi Bar-Zur",
+   "len": "20:43",
+   "find": "staking",
+   "cover": "Roi Bar-Zur"
+  },
+  "G3OYyUZnr-g": {
+   "title": "Voting and food security on a blockchain",
+   "who": "Nimrod Talmon",
+   "len": "36:27",
+   "find": "metric voting dao",
+   "cover": "Nimrod Talmon"
+  },
+  "eheGIMcKSTw": {
+   "title": "What monetary history teaches crypto",
+   "who": "Dror Goldberg",
+   "len": "26:14",
+   "find": "money economics",
+   "cover": "Dror Goldberg"
+  },
+  "mZ5zCGskUNU": {
+   "title": "The closing panel",
+   "who": "Mid-Chain 2026 speakers",
+   "len": "1:07:38",
+   "find": "",
+   "cover": "Closing panel"
+  },
+  "bKYsOggDVS0": {
+   "title": "The full day, part 1",
+   "who": "Opening, Julien Prat, sessions 1 and 2",
+   "len": "4:55:12",
+   "find": "",
+   "cover": "Full day: part 1"
+  },
+  "brCCRgMkISw": {
+   "title": "The full day, part 2",
+   "who": "Sessions 3 and 4, and Yehuda Lindell",
+   "len": "3:48:09",
+   "find": "",
+   "cover": "Full day: part 2"
+  },
+  "wEvEvmK7nyg": {
+   "title": [
+    "All about Starknet and Cairo",
+    "הכול על Starknet ו־Cairo"
+   ],
+   "who": [
+    "Ariel Elperin",
+    "Ariel Elperin"
+   ],
+   "len": "2:33:58",
+   "find": "starkware zk hebrew עברית",
+   "cover": [
+    "Starknet + Cairo",
+    "Starknet + Cairo"
+   ]
+  },
+  "yUcNXZt9gRI": {
+   "title": [
+    "Scaling with Arbitrum",
+    "סקלביליות עם ארביטרום"
+   ],
+   "who": [
+    "Tsahi Zidenberg",
+    "צחי זידנברג"
+   ],
+   "len": "51:46",
+   "find": "rollup l2 Tsahi Zidenberg hebrew עברית",
+   "cover": [
+    "Arbitrum",
+    "ארביטרום"
+   ]
+  },
+  "Yb5u36PJKwI": {
+   "title": [
+    "Event indexing with The Graph",
+    "איך עוקבים אחרי אירועים עם The Graph"
+   ],
+   "who": [
+    "Shahaf, NFTrade",
+    "שחף, NFTrade"
+   ],
+   "len": "1:04:06",
+   "find": "solidity indexing hebrew עברית",
+   "cover": [
+    "The Graph",
+    "The Graph"
+   ]
+  },
+  "4K83TVe63GE": {
+   "title": [
+    "Getting started with DeFi",
+    "היכרות ופיתוח עם DeFi"
+   ],
+   "who": [
+    "Weekly livestream, 2022",
+    "שידור שבועי, 2022"
+   ],
+   "len": "1:02:03",
+   "find": "פינטק hebrew עברית",
+   "cover": [
+    "DeFi",
+    "DeFi"
+   ]
+  },
+  "A0nVS85mRXI": {
+   "title": [
+    "The code behind NFTs",
+    "הקוד שמאחורי ה־NFT"
+   ],
+   "who": [
+    "Weekly livestream, 2022",
+    "שידור שבועי, 2022"
+   ],
+   "len": "1:06:23",
+   "find": "solidity hebrew עברית",
+   "cover": [
+    "NFT",
+    "NFT"
+   ]
+  },
+  "6i2qvZ61BkM": {
+   "title": [
+    "Writing tests for beginners",
+    "כתיבת בדיקות למתחילים"
+   ],
+   "who": [
+    "Roy Osherove and Tsahi Zidenberg",
+    "רועי אושרוב וצחי זידנברג"
+   ],
+   "len": "59:39",
+   "find": "tdd Roy Osherove hebrew עברית",
+   "cover": [
+    "Testing",
+    "בדיקות"
+   ]
+  },
+  "mIAmMnLx7bA": {
+   "title": [
+    "Decentralized storage: IPFS vs Arweave",
+    "אחסון מבוזר: IPFS מול Arweave"
+   ],
+   "who": [
+    "Roy Osherove and Tsahi Zidenberg",
+    "רועי אושרוב וצחי זידנברג"
+   ],
+   "len": "54:27",
+   "find": "storage hebrew עברית",
+   "cover": [
+    "IPFS / Arweave",
+    "IPFS / Arweave"
+   ]
+  },
+  "Qqxgmk0pbSg": {
+   "title": [
+    "Bitcoin vs. the quantum computer",
+    "ביטקוין מול המחשב הקוונטי: מי ינצח?"
+   ],
+   "who": [
+    "With Blockchain B7",
+    "בשיתוף Blockchain B7"
+   ],
+   "len": "2:03:51",
+   "find": "quantum hebrew עברית",
+   "cover": [
+    "Bitcoin vs. quantum",
+    "ביטקוין וקוונטים"
+   ]
+  },
+  "0mnBCWeBHog": {
+   "title": [
+    "Solidity with a Svelte front end",
+    "Solidity עם ממשק ב־Svelte"
+   ],
+   "who": [
+    "Roy Osherove",
+    "רועי אושרוב"
+   ],
+   "len": "1:17:25",
+   "find": "hardhat ethers Roy Osherove hebrew עברית",
+   "cover": [
+    "Solidity + Svelte",
+    "Solidity + Svelte"
+   ]
+  },
+  "IL8LhUVejZw": {
+   "title": [
+    "Meetup 1: getting started in Web3",
+    "מיטאפ 1: איך מתחילים לפתח בווב 3"
+   ],
+   "who": [
+    "Recorded at our first meetup",
+    "ההקלטה מהמפגש הראשון"
+   ],
+   "len": "1:03:59",
+   "find": "beginner hebrew עברית",
+   "cover": [
+    "Meetup 1",
+    "מיטאפ 1"
+   ]
+  },
+  "SgfvQuNwp18": {
+   "title": [
+    "How to start building in Web3",
+    "איך מתחילים לפתח בווב 3"
+   ],
+   "who": [
+    "Amir Hagafny and Roy Osherove",
+    "אמיר הגפני ורועי אושרוב"
+   ],
+   "len": "1:02:59",
+   "find": "beginner Roy Osherove hebrew עברית",
+   "cover": [
+    "Start in Web3",
+    "מתחילים כאן"
+   ]
+  },
+  "ILf20dYj21E": {
+   "title": [
+    "Tokenomics and smart contract exploits",
+    "טוקנומיקס, ופריצות לחוזים חכמים"
+   ],
+   "who": [
+    "Yehoshua Zlotogorsky and Yura Sherman",
+    "Yehoshua Zlotogorsky ו־Yura Sherman"
+   ],
+   "len": "2:29:47",
+   "find": "certora own protocol security hebrew עברית",
+   "cover": [
+    "Meetup 3",
+    "מיטאפ 3"
+   ]
+  }
+ }
+}
